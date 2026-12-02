@@ -1,0 +1,468 @@
+{
+  "gerado_em": "2026-10-27T20:29:59.310Z",
+  "observacao": "Arquivo gerado por npm run consolidar. Não editar à mão: cada execução o reescreve a partir das evidências. Para corrigir um número, corrija a evidência e gere de novo.",
+  "requisitos": {
+    "RNF001": {
+      "requisito": "Tempo de resposta",
+      "criterio": "≤ 3 s nas rotas críticas; ≤ 5 s nas gerais; cache nos endpoints de leitura pesada",
+      "medido_em": "2026-10-27T16:15:08.257Z",
+      "p95_rotas_criticas_ms": 10.45,
+      "p95_consultas_gerais_ms": 10.19,
+      "requisicoes": 17414,
+      "taxa_falha": 0,
+      "duracao_execucao_s": 171,
+      "serie_execucoes_preservadas": [
+        {
+          "arquivo": "rnf001-2026-10-14-reexecucao-base-engrossada.json",
+          "p95_criticas_ms": 6.75
+        },
+        {
+          "arquivo": "rnf001-2026-10-16-12-22.json",
+          "p95_criticas_ms": 4.95
+        },
+        {
+          "arquivo": "rnf001-2026-10-27-16-15.json",
+          "p95_criticas_ms": 10.45
+        }
+      ],
+      "cache": {
+        "reducao_mediana_percentual": 42.8,
+        "rotas_servidas_do_cache": "5 de 5",
+        "repeticoes_por_rota": 7,
+        "por_rota": [
+          {
+            "rota": "consumo por veículo",
+            "sem_cache_ms": 4.61,
+            "com_cache_ms": 4.02,
+            "reducao_percentual": 13
+          },
+          {
+            "rota": "situação da frota",
+            "sem_cache_ms": 4.9,
+            "com_cache_ms": 3.28,
+            "reducao_percentual": 33
+          },
+          {
+            "rota": "manutenções por período",
+            "sem_cache_ms": 6.38,
+            "com_cache_ms": 3.06,
+            "reducao_percentual": 52.1
+          },
+          {
+            "rota": "pendências abertas",
+            "sem_cache_ms": 4.48,
+            "com_cache_ms": 2.56,
+            "reducao_percentual": 42.8
+          },
+          {
+            "rota": "movimentação de viagens",
+            "sem_cache_ms": 8.49,
+            "com_cache_ms": 3.31,
+            "reducao_percentual": 61.1
+          }
+        ],
+        "invalidacao_apos_escrita": true
+      },
+      "evidencias": [
+        "bloco4/evidencias/rnf001-ultimo.json",
+        "bloco4/evidencias/rnf001-cache.json"
+      ]
+    },
+    "RNF002": {
+      "requisito": "Interface responsiva",
+      "criterio": "layout adaptável a partir de 320 px; telas principais validadas",
+      "medido_em": "2026-10-26T17:44:39.613Z",
+      "medicoes": 52,
+      "telas": 13,
+      "resolucoes": [
+        "320x568 (piso do requisito)",
+        "768x1024 (tablet)",
+        "1366x768 (notebook)",
+        "1920x1080 (teto do requisito)"
+      ],
+      "transbordo_maximo_px": 0,
+      "acima_da_tolerancia": 0,
+      "inclui_tela_publica": true,
+      "evidencias": [
+        "bloco3/evidencias/rnf002-medicoes.csv"
+      ]
+    },
+    "RNF003": {
+      "requisito": "Eficiência dos fluxos",
+      "criterio": "fluxos principais com no máximo 3 ações",
+      "medido_em": "2026-10-26T17:44:53.088Z",
+      "limite_acoes": 3,
+      "fluxos": [
+        {
+          "fluxo": "Criar solicitação (Solicitante, pelo atalho do painel)",
+          "acoes": 3,
+          "tempo_s": 0.9,
+          "sob_limite": true,
+          "situacao": "dentro do limite"
+        },
+        {
+          "fluxo": "Criar solicitação (caminho longo, pelo menu)",
+          "acoes": 4,
+          "tempo_s": 1,
+          "sob_limite": false,
+          "situacao": "comparação, sem limite aplicado"
+        },
+        {
+          "fluxo": "Aprovar solicitação (Coordenação)",
+          "acoes": 3,
+          "tempo_s": 1,
+          "sob_limite": true,
+          "situacao": "dentro do limite"
+        },
+        {
+          "fluxo": "Consultar agenda do dia (Motorista)",
+          "acoes": 0,
+          "tempo_s": 0,
+          "sob_limite": true,
+          "situacao": "dentro do limite"
+        },
+        {
+          "fluxo": "Abrir calendário de viagens (Coordenação)",
+          "acoes": 1,
+          "tempo_s": 0.3,
+          "sob_limite": true,
+          "situacao": "dentro do limite"
+        },
+        {
+          "fluxo": "Abrir situação da frota (Coordenação)",
+          "acoes": 1,
+          "tempo_s": 0.2,
+          "sob_limite": true,
+          "situacao": "dentro do limite"
+        }
+      ],
+      "fluxos_sob_limite": 5,
+      "excedentes": 0,
+      "evidencias": [
+        "bloco3/evidencias/rnf003-fluxos.csv",
+        "bloco3/evidencias/rnf003-fluxos.json"
+      ]
+    },
+    "RNF004": {
+      "requisito": "Disponibilidade",
+      "criterio": "≥ 99,9% no período observado",
+      "medido_em": "2026-10-27T20:25:52.638Z",
+      "inicio": "2026-10-26T17:46:21.615Z",
+      "fim": "2026-10-27T16:00:25.139Z",
+      "percentual": 100,
+      "alvo": 99.9,
+      "atende": true,
+      "sondas": 15967,
+      "intervalo_sondagem_s": 5,
+      "observado_h": 22.23,
+      "janela_declarada_h": 22.23,
+      "cobertura_percentual": 100,
+      "indisponivel_s": 0,
+      "interrupcoes": [],
+      "lacunas_de_observacao": 0,
+      "calibracao": {
+        "descricao": "interrupções induzidas de duração conhecida, antes da observação",
+        "interrupcoes_detectadas": "25 s, 20 s e 40 s",
+        "arquivo": "bloco4/evidencias/rnf004-calibracao-LEIA.md"
+      },
+      "evidencias": [
+        "bloco4/evidencias/rnf004-resultado.json",
+        "bloco4/evidencias/rnf004-sondas.jsonl"
+      ]
+    },
+    "RNF005": {
+      "requisito": "Backup e recuperação",
+      "criterio": "RTO ≤ 4 h e RPO ≤ 24 h, verificados por restauração",
+      "medido_em": "2026-10-26T17:46:21.372Z",
+      "rto_s": 1.7,
+      "rto_limite_h": 4,
+      "rpo_h": 24,
+      "etapas_aprovadas": "11 de 11",
+      "etapas": [
+        {
+          "etapa": "geração da cópia",
+          "ok": true,
+          "detalhe": "3.45 MB em <PASTA-DE-BACKUP>\\jabcar-2026-10-26-17-46-19.sql"
+        },
+        {
+          "etapa": "restauração",
+          "ok": true,
+          "detalhe": "banco jabcar_restauracao_teste reconstruído"
+        },
+        {
+          "etapa": "tabela usuarios",
+          "ok": true,
+          "detalhe": "9 antes, 9 depois"
+        },
+        {
+          "etapa": "tabela veiculos",
+          "ok": true,
+          "detalhe": "8 antes, 8 depois"
+        },
+        {
+          "etapa": "tabela solicitacoes",
+          "ok": true,
+          "detalhe": "8 antes, 8 depois"
+        },
+        {
+          "etapa": "tabela viagens",
+          "ok": true,
+          "detalhe": "6 antes, 6 depois"
+        },
+        {
+          "etapa": "tabela passageiros",
+          "ok": true,
+          "detalhe": "29 antes, 29 depois"
+        },
+        {
+          "etapa": "tabela auditoria",
+          "ok": true,
+          "detalhe": "10243 antes, 10243 depois"
+        },
+        {
+          "etapa": "dados cifrados preservados",
+          "ok": true,
+          "detalhe": "3 CNH no formato enc:v1:"
+        },
+        {
+          "etapa": "rotina diária agendada",
+          "ok": true,
+          "detalhe": "tarefa \"JabCar-Backup\" ativa, chamando npm run backup"
+        },
+        {
+          "etapa": "cópia fora do alcance de uma falha do equipamento",
+          "ok": true,
+          "detalhe": "<PASTA-DE-BACKUP> é pasta sincronizada: a cópia existe também fora da máquina. Observação: a sincronização propaga exclusões, portanto protege contra perda do equipamento, não contra apagar por engano"
+        }
+      ],
+      "evidencias": [
+        "bloco4/evidencias/rnf005-resultado.json"
+      ]
+    },
+    "RNF006": {
+      "requisito": "Segurança",
+      "criterio": "0 vulnerabilidades críticas em produção; scans e pentests com correções aplicadas",
+      "medido_em": "2026-10-26T17:46:18.162Z",
+      "verificacoes": "33 de 33",
+      "por_categoria": {
+        "dependências": {
+          "total": 4,
+          "ok": 4
+        },
+        "cabeçalhos": {
+          "total": 5,
+          "ok": 5
+        },
+        "injeção": {
+          "total": 4,
+          "ok": 4
+        },
+        "autenticação": {
+          "total": 7,
+          "ok": 7
+        },
+        "exposição": {
+          "total": 9,
+          "ok": 9
+        },
+        "autorização": {
+          "total": 4,
+          "ok": 4
+        }
+      },
+      "dependencias": [
+        {
+          "pasta": "raiz",
+          "producao": {
+            "info": 0,
+            "low": 0,
+            "moderate": 0,
+            "high": 0,
+            "critical": 0,
+            "total": 0
+          },
+          "apenas_desenvolvimento": [
+            "critical concurrently",
+            "critical shell-quote"
+          ]
+        },
+        {
+          "pasta": "server",
+          "producao": {
+            "info": 0,
+            "low": 0,
+            "moderate": 0,
+            "high": 0,
+            "critical": 0,
+            "total": 0
+          },
+          "apenas_desenvolvimento": []
+        },
+        {
+          "pasta": "web",
+          "producao": {},
+          "apenas_desenvolvimento": []
+        }
+      ],
+      "reprovadas": [],
+      "evidencias": [
+        "bloco4/evidencias/rnf006-resultado.json"
+      ]
+    },
+    "RNF010": {
+      "requisito": "Acessibilidade",
+      "criterio": "WCAG 2.1 nível A nas telas críticas; navegação por teclado nos fluxos principais",
+      "medido_em": "2026-10-26T17:46:01.354Z",
+      "telas_auditadas": 13,
+      "violacoes_nivel_A": 0,
+      "apontamentos_nivel_AA": 12,
+      "ocorrencias_nivel_AA": 128,
+      "nota_sobre_AA": "O nível AA está acima do exigido pelo requisito, que estabelece o nível A. Os apontamentos são de uma única regra, contraste de cor, presente nas telas internas.",
+      "por_tela": [
+        {
+          "tela": "Login",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Painel",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Solicitações",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Viagens",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Frota",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Manutenção",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Abastecimento",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Licenciamento",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Usuários",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Relatórios",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Administração",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Perfil",
+          "nivelA": 0,
+          "nivelAA": 1
+        },
+        {
+          "tela": "Confirmação de presença",
+          "nivelA": 0,
+          "nivelAA": 0
+        }
+      ],
+      "evidencias": [
+        "bloco3/evidencias/rnf010-acessibilidade.json"
+      ]
+    },
+    "RNF012": {
+      "requisito": "Escalabilidade",
+      "criterio": "≥ 500 usuários simultâneos e ≥ 1.000 solicitações por dia",
+      "medido_em": "2026-10-27T16:22:29.409Z",
+      "usuarios_maximos": 500,
+      "p95_leitura_ms": 659,
+      "p99_leitura_ms": 718,
+      "requisicoes": 93162,
+      "taxa_erro": 0,
+      "solicitacoes_criadas": 1000,
+      "p95_criacao_ms": 104,
+      "serie_execucoes_preservadas": [
+        {
+          "arquivo": "rnf012-2026-10-14-terceira-execucao.json",
+          "p95_leitura_ms": 1160,
+          "taxa_erro": 0
+        },
+        {
+          "arquivo": "rnf012-2026-10-16-12-27.json",
+          "p95_leitura_ms": 952,
+          "taxa_erro": 0
+        },
+        {
+          "arquivo": "rnf012-2026-10-16-12-33.json",
+          "p95_leitura_ms": 922,
+          "taxa_erro": 0
+        },
+        {
+          "arquivo": "rnf012-2026-10-27-16-22.json",
+          "p95_leitura_ms": 659,
+          "taxa_erro": 0
+        }
+      ],
+      "evidencias": [
+        "bloco4/evidencias/rnf012-ultimo.json"
+      ]
+    },
+    "RNF007": {
+      "requisito": "Autenticação e autorização",
+      "criterio": "100% das rotas sensíveis protegidas; política de senha forte; expiração de sessão",
+      "como": "Matriz exaustiva de rotas sensíveis por perfil, conferindo acessos permitidos e negados, mais sete senhas fracas e uma forte submetidas à rota real de troca de senha.",
+      "comando": "npm run rnf007",
+      "nota": "Imprime no terminal e não grava arquivo. A saída completa da última execução está em verificacoes/execucoes/, no arquivo rnf.txt da pasta mais recente."
+    },
+    "RNF008": {
+      "requisito": "Criptografia e armazenamento seguro",
+      "criterio": "nenhuma senha em texto claro; nenhum segredo no repositório; HTTPS documentado",
+      "como": "Consulta ao banco identificando algoritmo e fator de custo pelo formato do hash, mais varredura do repositório por atribuição literal de segredo.",
+      "comando": "npm run rnf008",
+      "nota": "Imprime no terminal e não grava arquivo."
+    },
+    "RNF009": {
+      "requisito": "Código limpo e documentado",
+      "criterio": "análise estática sem erros; ≥ 80% dos módulos documentados; nenhuma consulta fora da camada de modelo",
+      "como": "ESLint sobre todo o JavaScript, mais verificação própria que procura SQL fora dos models e manipulação de HTTP dentro deles.",
+      "comando": "npm run lint e npm run rnf009",
+      "nota": "Imprimem no terminal e não gravam arquivo."
+    },
+    "RNF011": {
+      "requisito": "Capacidade de importação",
+      "criterio": "até 10 MB ou 10.000 registros, com prévia, validação e relatório de erros",
+      "como": "Geração de CSV e XLSX no limite declarado, submetidos à rota real, com conferência no banco do que entrou e exercício do tratamento de erro.",
+      "comando": "npm run rnf011",
+      "nota": "Imprime no terminal e não grava arquivo."
+    }
+  },
+  "suite_interface": {
+    "medido_em": "2026-10-26T17:46:02.621Z",
+    "casos": 38,
+    "aprovados": 38,
+    "falhas": 0,
+    "instaveis": 0,
+    "duracao_s": 175,
+    "evidencia": "bloco3/evidencias/resultado.json"
+  },
+  "evidencias_ausentes": []
+}

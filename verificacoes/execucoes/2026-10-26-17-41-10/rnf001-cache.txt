@@ -1,0 +1,26 @@
+======================================================================
+RNF001 — efeito do cache nas consultas de leitura pesada
+======================================================================
+  API: http://localhost:3333/api
+
+[1] Tempo sem cache (primeira chamada) e com cache (chamadas seguintes)
+  ------------------------------------------------------------------
+  ok    consumo por veículo        sem cache     4.6 ms  com cache    4.0 ms  redução  13.0%
+  ok    situação da frota          sem cache     4.9 ms  com cache    3.3 ms  redução  33.0%
+  ok    manutenções por período    sem cache     6.4 ms  com cache    3.1 ms  redução  52.1%
+  ok    pendências abertas         sem cache     4.5 ms  com cache    2.6 ms  redução  42.8%
+  ok    movimentação de viagens    sem cache     8.5 ms  com cache    3.3 ms  redução  61.1%
+
+[2] A escrita descarta o cache
+  ------------------------------------------------------------------
+  ok      a rota está em cache antes da escrita
+  ok      a escrita descartou o cache — a consulta seguinte voltou ao banco
+
+======================================================================
+  5 de 5 rotas servidas do cache em todas as repetições.
+  Redução mediana do tempo de resposta: 42.8%.
+
+  Evidência em bloco4/evidencias/rnf001-cache.json
+
+  Cache implementado, efetivo e invalidado na escrita.
+

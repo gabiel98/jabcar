@@ -1,0 +1,35 @@
+# Normalização de quebra de linha.
+#
+# O Windows termina a linha com CRLF e o Linux com LF. Sem esta configuração,
+# o Git avisa a cada "git add" e, pior, um colaborador em outro sistema
+# operacional produz um diff em que o arquivo inteiro aparece como alterado,
+# mesmo que nada tenha mudado de fato.
+#
+# A regra abaixo guarda tudo com LF no repositório e entrega na forma nativa
+# de cada máquina ao clonar.
+* text=auto eol=lf
+
+# Arquivos que precisam manter CRLF para funcionar no Windows: o interpretador
+# de lote falha em linhas terminadas só com LF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Binários — nunca converter, sob risco de corromper o arquivo.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.pdf   binary
+*.xlsx  binary
+*.docx  binary
+*.pptx  binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.zip   binary
+
+# Tratados como texto, para que o diff seja legível.
+*.svg text
+*.md  text
+*.sql text

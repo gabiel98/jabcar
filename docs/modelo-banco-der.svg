@@ -1,0 +1,322 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 900" width="1320" height="900" font-family="Segoe UI, Arial, sans-serif">
+  <title>Modelo conceitual do banco de dados do JabCar</title>
+  <desc>Diagrama entidade-relacionamento com as 26 tabelas do sistema, agrupadas por modulo.</desc>
+  <rect width="1320" height="900" fill="#ffffff"/>
+  <text x="660" y="34" text-anchor="middle" font-size="18" font-weight="600" fill="#0d4f4a">JabCar — modelo conceitual do banco de dados (MySQL)</text>
+  <text x="660" y="54" text-anchor="middle" font-size="11.5" fill="#5c6b68">Relacionamentos 1:N representados pelas ligacoes entre chave estrangeira e chave primaria</text>
+  <text x="145" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#0d4f4a">Usuarios e acesso</text>
+  <text x="385" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#2c6e64">Frota</text>
+  <text x="645" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#8a5d0a">Operacional</text>
+  <text x="915" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#7a4a12">Custos e obrigacoes</text>
+  <text x="1185" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#4a5a58">Sistema</text>
+  <path d="M145,232 C145,232 145,214 145,214" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="145" cy="232" r="2.6" fill="#0d4f4a"/>
+  <circle cx="145" cy="214" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M145,480 C145,480 145,214 145,214" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="145" cy="480" r="2.6" fill="#0d4f4a"/>
+  <circle cx="145" cy="214" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M385,200 C385,200 385,199 385,199" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="385" cy="200" r="2.6" fill="#0d4f4a"/>
+  <circle cx="385" cy="199" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M385,372 C385,372 385,352 385,352" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="385" cy="372" r="2.6" fill="#0d4f4a"/>
+  <circle cx="385" cy="352" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M385,468 C385,468 385,352 385,352" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="385" cy="468" r="2.6" fill="#0d4f4a"/>
+  <circle cx="385" cy="352" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M385,576 C385,576 385,352 385,352" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="385" cy="576" r="2.6" fill="#0d4f4a"/>
+  <circle cx="385" cy="352" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M540,160 C395,160 395,153 250,153" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="540" cy="160" r="2.6" fill="#0d4f4a"/>
+  <circle cx="250" cy="153" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M645,252 C645,252 645,229 645,229" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="645" cy="252" r="2.6" fill="#0d4f4a"/>
+  <circle cx="645" cy="229" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M645,360 C645,360 645,229 645,229" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="645" cy="360" r="2.6" fill="#0d4f4a"/>
+  <circle cx="645" cy="229" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M645,456 C645,456 645,229 645,229" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="645" cy="456" r="2.6" fill="#0d4f4a"/>
+  <circle cx="645" cy="229" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M540,532 C515,532 515,276 490,276" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="540" cy="532" r="2.6" fill="#0d4f4a"/>
+  <circle cx="490" cy="276" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M645,628 C645,628 645,608 645,608" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="645" cy="628" r="2.6" fill="#0d4f4a"/>
+  <circle cx="645" cy="608" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M645,724 C395,724 395,214 145,214" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="645" cy="724" r="2.6" fill="#0d4f4a"/>
+  <circle cx="145" cy="214" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M810,249 C650,249 650,276 490,276" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="810" cy="249" r="2.6" fill="#0d4f4a"/>
+  <circle cx="490" cy="276" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M810,472 C650,472 650,276 490,276" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="810" cy="472" r="2.6" fill="#0d4f4a"/>
+  <circle cx="490" cy="276" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M915,404 C915,404 915,400 915,400" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="915" cy="404" r="2.6" fill="#0d4f4a"/>
+  <circle cx="915" cy="400" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M810,613 C650,613 650,276 490,276" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="810" cy="613" r="2.6" fill="#0d4f4a"/>
+  <circle cx="490" cy="276" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M810,726 C650,726 650,276 490,276" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="810" cy="726" r="2.6" fill="#0d4f4a"/>
+  <circle cx="490" cy="276" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M915,780 C915,780 915,779 915,779" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="915" cy="780" r="2.6" fill="#0d4f4a"/>
+  <circle cx="915" cy="779" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M1080,146 C665,146 665,153 250,153" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="1080" cy="146" r="2.6" fill="#0d4f4a"/>
+  <circle cx="250" cy="153" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <path d="M1080,261 C665,261 665,153 250,153" fill="none" stroke="#9aacab" stroke-width="1.1"/>
+  <circle cx="1080" cy="261" r="2.6" fill="#0d4f4a"/>
+  <circle cx="250" cy="153" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <rect x="40" y="92" width="210" height="122" rx="6" fill="#ffffff" stroke="#7fa9a3" stroke-width="1.2"/>
+  <path d="M40,98 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#e9f2f0"/>
+  <line x1="40" y1="116" x2="250" y2="116" stroke="#7fa9a3"/>
+  <text x="49" y="108" font-size="11.5" font-weight="700" fill="#0d4f4a">usuarios</text>
+  <text x="51" y="129" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="51" y="144" font-size="9.8" font-weight="400" fill="#4a5a58">nome</text>
+  <text x="51" y="159" font-size="9.8" font-weight="400" fill="#4a5a58">email (UK)</text>
+  <text x="51" y="174" font-size="9.8" font-weight="400" fill="#4a5a58">senha_hash</text>
+  <text x="51" y="189" font-size="9.8" font-weight="400" fill="#4a5a58">perfil</text>
+  <text x="51" y="204" font-size="9.8" font-weight="400" fill="#4a5a58">ativo</text>
+  <rect x="40" y="232" width="210" height="122" rx="6" fill="#ffffff" stroke="#7fa9a3" stroke-width="1.2"/>
+  <path d="M40,238 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#e9f2f0"/>
+  <line x1="40" y1="256" x2="250" y2="256" stroke="#7fa9a3"/>
+  <text x="49" y="248" font-size="11.5" font-weight="700" fill="#0d4f4a">motoristas</text>
+  <text x="51" y="269" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="51" y="284" font-size="9.8" font-weight="400" fill="#4a5a58">usuario_id (FK,UK)</text>
+  <text x="51" y="299" font-size="9.8" font-weight="400" fill="#4a5a58">cnh</text>
+  <text x="51" y="314" font-size="9.8" font-weight="400" fill="#4a5a58">categoria_cnh</text>
+  <text x="51" y="329" font-size="9.8" font-weight="400" fill="#4a5a58">validade_cnh</text>
+  <text x="51" y="344" font-size="9.8" font-weight="400" fill="#4a5a58">disponivel</text>
+  <rect x="40" y="372" width="210" height="92" rx="6" fill="#ffffff" stroke="#b7c2c0" stroke-width="1.2"/>
+  <path d="M40,378 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#f1f4f3"/>
+  <line x1="40" y1="396" x2="250" y2="396" stroke="#b7c2c0"/>
+  <text x="49" y="388" font-size="11.5" font-weight="700" fill="#4a5a58">permissoes</text>
+  <text x="51" y="409" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="51" y="424" font-size="9.8" font-weight="400" fill="#4a5a58">perfil</text>
+  <text x="51" y="439" font-size="9.8" font-weight="400" fill="#4a5a58">recurso</text>
+  <text x="51" y="454" font-size="9.8" font-weight="400" fill="#4a5a58">habilitado</text>
+  <rect x="40" y="480" width="210" height="107" rx="6" fill="#ffffff" stroke="#b7c2c0" stroke-width="1.2"/>
+  <path d="M40,486 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#f1f4f3"/>
+  <line x1="40" y1="504" x2="250" y2="504" stroke="#b7c2c0"/>
+  <text x="49" y="496" font-size="11.5" font-weight="700" fill="#4a5a58">convites</text>
+  <text x="51" y="517" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="51" y="532" font-size="9.8" font-weight="400" fill="#4a5a58">token (UK)</text>
+  <text x="51" y="547" font-size="9.8" font-weight="400" fill="#4a5a58">perfil</text>
+  <text x="51" y="562" font-size="9.8" font-weight="400" fill="#4a5a58">expira_em</text>
+  <text x="51" y="577" font-size="9.8" font-weight="400" fill="#4a5a58">criado_por (FK)</text>
+  <rect x="280" y="92" width="210" height="107" rx="6" fill="#ffffff" stroke="#8dbab2" stroke-width="1.2"/>
+  <path d="M280,98 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#e6f1ee"/>
+  <line x1="280" y1="116" x2="490" y2="116" stroke="#8dbab2"/>
+  <text x="289" y="108" font-size="11.5" font-weight="700" fill="#2c6e64">garagens</text>
+  <text x="291" y="129" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="291" y="144" font-size="9.8" font-weight="400" fill="#4a5a58">nome</text>
+  <text x="291" y="159" font-size="9.8" font-weight="400" fill="#4a5a58">endereco</text>
+  <text x="291" y="174" font-size="9.8" font-weight="400" fill="#4a5a58">tipo</text>
+  <text x="291" y="189" font-size="9.8" font-weight="400" fill="#4a5a58">ativo</text>
+  <rect x="280" y="200" width="210" height="152" rx="6" fill="#ffffff" stroke="#8dbab2" stroke-width="1.2"/>
+  <path d="M280,206 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#e6f1ee"/>
+  <line x1="280" y1="224" x2="490" y2="224" stroke="#8dbab2"/>
+  <text x="289" y="216" font-size="11.5" font-weight="700" fill="#2c6e64">veiculos</text>
+  <text x="291" y="237" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="291" y="252" font-size="9.8" font-weight="400" fill="#4a5a58">placa (UK)</text>
+  <text x="291" y="267" font-size="9.8" font-weight="400" fill="#4a5a58">marca</text>
+  <text x="291" y="282" font-size="9.8" font-weight="400" fill="#4a5a58">modelo</text>
+  <text x="291" y="297" font-size="9.8" font-weight="400" fill="#4a5a58">capacidade</text>
+  <text x="291" y="312" font-size="9.8" font-weight="400" fill="#4a5a58">km_atual</text>
+  <text x="291" y="327" font-size="9.8" font-weight="400" fill="#4a5a58">situacao</text>
+  <text x="291" y="342" font-size="9.8" font-weight="400" fill="#4a5a58">garagem_id (FK)</text>
+  <rect x="280" y="372" width="210" height="92" rx="6" fill="#ffffff" stroke="#8dbab2" stroke-width="1.2"/>
+  <path d="M280,378 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#e6f1ee"/>
+  <line x1="280" y1="396" x2="490" y2="396" stroke="#8dbab2"/>
+  <text x="289" y="388" font-size="11.5" font-weight="700" fill="#2c6e64">acessorios</text>
+  <text x="291" y="409" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="291" y="424" font-size="9.8" font-weight="400" fill="#4a5a58">veiculo_id (FK)</text>
+  <text x="291" y="439" font-size="9.8" font-weight="400" fill="#4a5a58">tipo</text>
+  <text x="291" y="454" font-size="9.8" font-weight="400" fill="#4a5a58">data_instalacao</text>
+  <rect x="280" y="468" width="210" height="107" rx="6" fill="#ffffff" stroke="#8dbab2" stroke-width="1.2"/>
+  <path d="M280,474 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#e6f1ee"/>
+  <line x1="280" y1="492" x2="490" y2="492" stroke="#8dbab2"/>
+  <text x="289" y="484" font-size="11.5" font-weight="700" fill="#2c6e64">eventos_veiculo</text>
+  <text x="291" y="505" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="291" y="520" font-size="9.8" font-weight="400" fill="#4a5a58">veiculo_id (FK)</text>
+  <text x="291" y="535" font-size="9.8" font-weight="400" fill="#4a5a58">tipo</text>
+  <text x="291" y="550" font-size="9.8" font-weight="400" fill="#4a5a58">data</text>
+  <text x="291" y="565" font-size="9.8" font-weight="400" fill="#4a5a58">registrado_por (FK)</text>
+  <rect x="280" y="576" width="210" height="107" rx="6" fill="#ffffff" stroke="#8dbab2" stroke-width="1.2"/>
+  <path d="M280,582 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#e6f1ee"/>
+  <line x1="280" y1="600" x2="490" y2="600" stroke="#8dbab2"/>
+  <text x="289" y="592" font-size="11.5" font-weight="700" fill="#2c6e64">km_historico</text>
+  <text x="291" y="613" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="291" y="628" font-size="9.8" font-weight="400" fill="#4a5a58">veiculo_id (FK)</text>
+  <text x="291" y="643" font-size="9.8" font-weight="400" fill="#4a5a58">km_anterior</text>
+  <text x="291" y="658" font-size="9.8" font-weight="400" fill="#4a5a58">km_novo</text>
+  <text x="291" y="673" font-size="9.8" font-weight="400" fill="#4a5a58">usuario_id (FK)</text>
+  <rect x="540" y="92" width="210" height="137" rx="6" fill="#ffffff" stroke="#dcc189" stroke-width="1.2"/>
+  <path d="M540,98 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fdf4e3"/>
+  <line x1="540" y1="116" x2="750" y2="116" stroke="#dcc189"/>
+  <text x="549" y="108" font-size="11.5" font-weight="700" fill="#8a5d0a">solicitacoes</text>
+  <text x="551" y="129" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="551" y="144" font-size="9.8" font-weight="400" fill="#4a5a58">numero (UK)</text>
+  <text x="551" y="159" font-size="9.8" font-weight="400" fill="#4a5a58">solicitante_id (FK)</text>
+  <text x="551" y="174" font-size="9.8" font-weight="400" fill="#4a5a58">data_saida</text>
+  <text x="551" y="189" font-size="9.8" font-weight="400" fill="#4a5a58">destino</text>
+  <text x="551" y="204" font-size="9.8" font-weight="400" fill="#4a5a58">status</text>
+  <text x="551" y="219" font-size="9.8" font-weight="400" fill="#4a5a58">decidido_por (FK)</text>
+  <rect x="540" y="252" width="210" height="107" rx="6" fill="#ffffff" stroke="#dcc189" stroke-width="1.2"/>
+  <path d="M540,258 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fdf4e3"/>
+  <line x1="540" y1="276" x2="750" y2="276" stroke="#dcc189"/>
+  <text x="549" y="268" font-size="11.5" font-weight="700" fill="#8a5d0a">passageiros</text>
+  <text x="551" y="289" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="551" y="304" font-size="9.8" font-weight="400" fill="#4a5a58">solicitacao_id (FK)</text>
+  <text x="551" y="319" font-size="9.8" font-weight="400" fill="#4a5a58">nome</text>
+  <text x="551" y="334" font-size="9.8" font-weight="400" fill="#4a5a58">cpf</text>
+  <text x="551" y="349" font-size="9.8" font-weight="400" fill="#4a5a58">confirmado</text>
+  <rect x="540" y="360" width="210" height="92" rx="6" fill="#ffffff" stroke="#dcc189" stroke-width="1.2"/>
+  <path d="M540,366 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fdf4e3"/>
+  <line x1="540" y1="384" x2="750" y2="384" stroke="#dcc189"/>
+  <text x="549" y="376" font-size="11.5" font-weight="700" fill="#8a5d0a">solicitacao_historico</text>
+  <text x="551" y="397" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="551" y="412" font-size="9.8" font-weight="400" fill="#4a5a58">solicitacao_id (FK)</text>
+  <text x="551" y="427" font-size="9.8" font-weight="400" fill="#4a5a58">usuario_id (FK)</text>
+  <text x="551" y="442" font-size="9.8" font-weight="400" fill="#4a5a58">acao</text>
+  <rect x="540" y="456" width="210" height="152" rx="6" fill="#ffffff" stroke="#dcc189" stroke-width="1.2"/>
+  <path d="M540,462 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fdf4e3"/>
+  <line x1="540" y1="480" x2="750" y2="480" stroke="#dcc189"/>
+  <text x="549" y="472" font-size="11.5" font-weight="700" fill="#8a5d0a">viagens</text>
+  <text x="551" y="493" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="551" y="508" font-size="9.8" font-weight="400" fill="#4a5a58">solicitacao_id (FK)</text>
+  <text x="551" y="523" font-size="9.8" font-weight="400" fill="#4a5a58">veiculo_id (FK)</text>
+  <text x="551" y="538" font-size="9.8" font-weight="400" fill="#4a5a58">motorista_id (FK)</text>
+  <text x="551" y="553" font-size="9.8" font-weight="400" fill="#4a5a58">token (UK)</text>
+  <text x="551" y="568" font-size="9.8" font-weight="400" fill="#4a5a58">status</text>
+  <text x="551" y="583" font-size="9.8" font-weight="400" fill="#4a5a58">km_inicial</text>
+  <text x="551" y="598" font-size="9.8" font-weight="400" fill="#4a5a58">km_final</text>
+  <rect x="540" y="628" width="210" height="92" rx="6" fill="#ffffff" stroke="#dcc189" stroke-width="1.2"/>
+  <path d="M540,634 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fdf4e3"/>
+  <line x1="540" y1="652" x2="750" y2="652" stroke="#dcc189"/>
+  <text x="549" y="644" font-size="11.5" font-weight="700" fill="#8a5d0a">ocorrencias</text>
+  <text x="551" y="665" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="551" y="680" font-size="9.8" font-weight="400" fill="#4a5a58">viagem_id (FK)</text>
+  <text x="551" y="695" font-size="9.8" font-weight="400" fill="#4a5a58">usuario_id (FK)</text>
+  <text x="551" y="710" font-size="9.8" font-weight="400" fill="#4a5a58">severidade</text>
+  <rect x="540" y="724" width="210" height="92" rx="6" fill="#ffffff" stroke="#dcc189" stroke-width="1.2"/>
+  <path d="M540,730 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fdf4e3"/>
+  <line x1="540" y1="748" x2="750" y2="748" stroke="#dcc189"/>
+  <text x="549" y="740" font-size="11.5" font-weight="700" fill="#8a5d0a">passageiros_frequentes</text>
+  <text x="551" y="761" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="551" y="776" font-size="9.8" font-weight="400" fill="#4a5a58">solicitante_id (FK)</text>
+  <text x="551" y="791" font-size="9.8" font-weight="400" fill="#4a5a58">nome</text>
+  <text x="551" y="806" font-size="9.8" font-weight="400" fill="#4a5a58">cpf</text>
+  <rect x="810" y="92" width="210" height="92" rx="6" fill="#ffffff" stroke="#d9bd8c" stroke-width="1.2"/>
+  <path d="M810,98 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fbf1e2"/>
+  <line x1="810" y1="116" x2="1020" y2="116" stroke="#d9bd8c"/>
+  <text x="819" y="108" font-size="11.5" font-weight="700" fill="#7a4a12">itens_manutencao</text>
+  <text x="821" y="129" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="821" y="144" font-size="9.8" font-weight="400" fill="#4a5a58">descricao</text>
+  <text x="821" y="159" font-size="9.8" font-weight="400" fill="#4a5a58">periodicidade_km</text>
+  <text x="821" y="174" font-size="9.8" font-weight="400" fill="#4a5a58">custo_medio</text>
+  <rect x="810" y="188" width="210" height="122" rx="6" fill="#ffffff" stroke="#d9bd8c" stroke-width="1.2"/>
+  <path d="M810,194 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fbf1e2"/>
+  <line x1="810" y1="212" x2="1020" y2="212" stroke="#d9bd8c"/>
+  <text x="819" y="204" font-size="11.5" font-weight="700" fill="#7a4a12">manutencoes</text>
+  <text x="821" y="225" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="821" y="240" font-size="9.8" font-weight="400" fill="#4a5a58">veiculo_id (FK)</text>
+  <text x="821" y="255" font-size="9.8" font-weight="400" fill="#4a5a58">tipo</text>
+  <text x="821" y="270" font-size="9.8" font-weight="400" fill="#4a5a58">data</text>
+  <text x="821" y="285" font-size="9.8" font-weight="400" fill="#4a5a58">custo</text>
+  <text x="821" y="300" font-size="9.8" font-weight="400" fill="#4a5a58">km</text>
+  <rect x="810" y="308" width="210" height="92" rx="6" fill="#ffffff" stroke="#d9bd8c" stroke-width="1.2"/>
+  <path d="M810,314 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fbf1e2"/>
+  <line x1="810" y1="332" x2="1020" y2="332" stroke="#d9bd8c"/>
+  <text x="819" y="324" font-size="11.5" font-weight="700" fill="#7a4a12">estabelecimentos</text>
+  <text x="821" y="345" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="821" y="360" font-size="9.8" font-weight="400" fill="#4a5a58">nome</text>
+  <text x="821" y="375" font-size="9.8" font-weight="400" fill="#4a5a58">cnpj</text>
+  <text x="821" y="390" font-size="9.8" font-weight="400" fill="#4a5a58">ativo</text>
+  <rect x="810" y="404" width="210" height="137" rx="6" fill="#ffffff" stroke="#d9bd8c" stroke-width="1.2"/>
+  <path d="M810,410 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fbf1e2"/>
+  <line x1="810" y1="428" x2="1020" y2="428" stroke="#d9bd8c"/>
+  <text x="819" y="420" font-size="11.5" font-weight="700" fill="#7a4a12">abastecimentos</text>
+  <text x="821" y="441" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="821" y="456" font-size="9.8" font-weight="400" fill="#4a5a58">veiculo_id (FK)</text>
+  <text x="821" y="471" font-size="9.8" font-weight="400" fill="#4a5a58">estabelecimento_id (FK)</text>
+  <text x="821" y="486" font-size="9.8" font-weight="400" fill="#4a5a58">motorista_id (FK)</text>
+  <text x="821" y="501" font-size="9.8" font-weight="400" fill="#4a5a58">litros</text>
+  <text x="821" y="516" font-size="9.8" font-weight="400" fill="#4a5a58">total</text>
+  <text x="821" y="531" font-size="9.8" font-weight="400" fill="#4a5a58">km</text>
+  <rect x="810" y="552" width="210" height="122" rx="6" fill="#ffffff" stroke="#d9bd8c" stroke-width="1.2"/>
+  <path d="M810,558 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fbf1e2"/>
+  <line x1="810" y1="576" x2="1020" y2="576" stroke="#d9bd8c"/>
+  <text x="819" y="568" font-size="11.5" font-weight="700" fill="#7a4a12">taxas</text>
+  <text x="821" y="589" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="821" y="604" font-size="9.8" font-weight="400" fill="#4a5a58">veiculo_id (FK)</text>
+  <text x="821" y="619" font-size="9.8" font-weight="400" fill="#4a5a58">tipo</text>
+  <text x="821" y="634" font-size="9.8" font-weight="400" fill="#4a5a58">valor</text>
+  <text x="821" y="649" font-size="9.8" font-weight="400" fill="#4a5a58">vencimento</text>
+  <text x="821" y="664" font-size="9.8" font-weight="400" fill="#4a5a58">pago_em</text>
+  <rect x="810" y="672" width="210" height="107" rx="6" fill="#ffffff" stroke="#d9bd8c" stroke-width="1.2"/>
+  <path d="M810,678 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fbf1e2"/>
+  <line x1="810" y1="696" x2="1020" y2="696" stroke="#d9bd8c"/>
+  <text x="819" y="688" font-size="11.5" font-weight="700" fill="#7a4a12">multas</text>
+  <text x="821" y="709" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="821" y="724" font-size="9.8" font-weight="400" fill="#4a5a58">veiculo_id (FK)</text>
+  <text x="821" y="739" font-size="9.8" font-weight="400" fill="#4a5a58">condutor_id (FK)</text>
+  <text x="821" y="754" font-size="9.8" font-weight="400" fill="#4a5a58">valor</text>
+  <text x="821" y="769" font-size="9.8" font-weight="400" fill="#4a5a58">status</text>
+  <rect x="810" y="780" width="210" height="92" rx="6" fill="#ffffff" stroke="#d9bd8c" stroke-width="1.2"/>
+  <path d="M810,786 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#fbf1e2"/>
+  <line x1="810" y1="804" x2="1020" y2="804" stroke="#d9bd8c"/>
+  <text x="819" y="796" font-size="11.5" font-weight="700" fill="#7a4a12">providencias</text>
+  <text x="821" y="817" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="821" y="832" font-size="9.8" font-weight="400" fill="#4a5a58">multa_id (FK)</text>
+  <text x="821" y="847" font-size="9.8" font-weight="400" fill="#4a5a58">descricao</text>
+  <text x="821" y="862" font-size="9.8" font-weight="400" fill="#4a5a58">data</text>
+  <rect x="1080" y="92" width="210" height="107" rx="6" fill="#ffffff" stroke="#b7c2c0" stroke-width="1.2"/>
+  <path d="M1080,98 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#f1f4f3"/>
+  <line x1="1080" y1="116" x2="1290" y2="116" stroke="#b7c2c0"/>
+  <text x="1089" y="108" font-size="11.5" font-weight="700" fill="#4a5a58">notificacoes</text>
+  <text x="1091" y="129" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="1091" y="144" font-size="9.8" font-weight="400" fill="#4a5a58">usuario_id (FK)</text>
+  <text x="1091" y="159" font-size="9.8" font-weight="400" fill="#4a5a58">titulo</text>
+  <text x="1091" y="174" font-size="9.8" font-weight="400" fill="#4a5a58">canal</text>
+  <text x="1091" y="189" font-size="9.8" font-weight="400" fill="#4a5a58">lida</text>
+  <rect x="1080" y="200" width="210" height="122" rx="6" fill="#ffffff" stroke="#b7c2c0" stroke-width="1.2"/>
+  <path d="M1080,206 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#f1f4f3"/>
+  <line x1="1080" y1="224" x2="1290" y2="224" stroke="#b7c2c0"/>
+  <text x="1089" y="216" font-size="11.5" font-weight="700" fill="#4a5a58">auditoria</text>
+  <text x="1091" y="237" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="1091" y="252" font-size="9.8" font-weight="400" fill="#4a5a58">usuario_id (FK)</text>
+  <text x="1091" y="267" font-size="9.8" font-weight="400" fill="#4a5a58">acao</text>
+  <text x="1091" y="282" font-size="9.8" font-weight="400" fill="#4a5a58">entidade</text>
+  <text x="1091" y="297" font-size="9.8" font-weight="400" fill="#4a5a58">entidade_id</text>
+  <text x="1091" y="312" font-size="9.8" font-weight="400" fill="#4a5a58">criado_em</text>
+  <rect x="1080" y="320" width="210" height="92" rx="6" fill="#ffffff" stroke="#b7c2c0" stroke-width="1.2"/>
+  <path d="M1080,326 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#f1f4f3"/>
+  <line x1="1080" y1="344" x2="1290" y2="344" stroke="#b7c2c0"/>
+  <text x="1089" y="336" font-size="11.5" font-weight="700" fill="#4a5a58">regras</text>
+  <text x="1091" y="357" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="1091" y="372" font-size="9.8" font-weight="400" fill="#4a5a58">chave (UK)</text>
+  <text x="1091" y="387" font-size="9.8" font-weight="400" fill="#4a5a58">valor</text>
+  <text x="1091" y="402" font-size="9.8" font-weight="400" fill="#4a5a58">versao</text>
+  <rect x="1080" y="416" width="210" height="77" rx="6" fill="#ffffff" stroke="#b7c2c0" stroke-width="1.2"/>
+  <path d="M1080,422 a6,6 0 0 1 6,-6 h198 a6,6 0 0 1 6,6 v18 h-210 z" fill="#f1f4f3"/>
+  <line x1="1080" y1="440" x2="1290" y2="440" stroke="#b7c2c0"/>
+  <text x="1089" y="432" font-size="11.5" font-weight="700" fill="#4a5a58">cadastros_auxiliares</text>
+  <text x="1091" y="453" font-size="9.8" font-weight="600" fill="#1f2d2b">id (PK)</text>
+  <text x="1091" y="468" font-size="9.8" font-weight="400" fill="#4a5a58">grupo</text>
+  <text x="1091" y="483" font-size="9.8" font-weight="400" fill="#4a5a58">valor</text>
+  <rect x="1080" y="512" width="210" height="120" rx="6" fill="#ffffff" stroke="#b7c2c0"/>
+  <text x="1089" y="530" font-size="11" font-weight="700" fill="#0d4f4a">Legenda</text>
+  <circle cx="1096" cy="546" r="2.6" fill="#0d4f4a"/>
+  <text x="1106" y="550" font-size="9.5" fill="#4a5a58">lado N (chave estrangeira)</text>
+  <circle cx="1096" cy="564" r="3.4" fill="none" stroke="#0d4f4a" stroke-width="1.4"/>
+  <text x="1106" y="568" font-size="9.5" fill="#4a5a58">lado 1 (chave primaria)</text>
+  <text x="1089" y="588" font-size="9.5" fill="#4a5a58">PK — chave primaria</text>
+  <text x="1089" y="602" font-size="9.5" fill="#4a5a58">FK — chave estrangeira</text>
+  <text x="1089" y="616" font-size="9.5" fill="#4a5a58">UK — restricao de unicidade</text>
+</svg>

@@ -1,0 +1,1 @@
+time="2026-10-26T13:38:22-04:00" level=error msg="accepts 1 arg(s), received 3: arg should either be \"-\", if reading script from stdin, or a path to a script file"

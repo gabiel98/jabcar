@@ -1,0 +1,66 @@
+{
+  "data": "2026-10-26T17:46:18.286Z",
+  "etapas": [
+    {
+      "etapa": "geração da cópia",
+      "ok": true,
+      "detalhe": "3.45 MB em C:\\Users\\gabri\\OneDrive\\Backups\\JabCar\\jabcar-2026-10-26-17-46-19.sql",
+      "ms": 455
+    },
+    {
+      "etapa": "restauração",
+      "ok": true,
+      "detalhe": "banco jabcar_restauracao_teste reconstruído",
+      "ms": 1284
+    },
+    {
+      "etapa": "tabela usuarios",
+      "ok": true,
+      "detalhe": "9 antes, 9 depois"
+    },
+    {
+      "etapa": "tabela veiculos",
+      "ok": true,
+      "detalhe": "8 antes, 8 depois"
+    },
+    {
+      "etapa": "tabela solicitacoes",
+      "ok": true,
+      "detalhe": "8 antes, 8 depois"
+    },
+    {
+      "etapa": "tabela viagens",
+      "ok": true,
+      "detalhe": "6 antes, 6 depois"
+    },
+    {
+      "etapa": "tabela passageiros",
+      "ok": true,
+      "detalhe": "29 antes, 29 depois"
+    },
+    {
+      "etapa": "tabela auditoria",
+      "ok": true,
+      "detalhe": "10243 antes, 10243 depois"
+    },
+    {
+      "etapa": "dados cifrados preservados",
+      "ok": true,
+      "detalhe": "3 CNH no formato enc:v1:"
+    },
+    {
+      "etapa": "rotina diária agendada",
+      "ok": true,
+      "detalhe": "tarefa \"JabCar-Backup\" ativa, chamando npm run backup"
+    },
+    {
+      "etapa": "cópia fora do alcance de uma falha do equipamento",
+      "ok": true,
+      "detalhe": "C:\\Users\\gabri\\OneDrive\\Backups\\JabCar é pasta sincronizada: a cópia existe também fora da máquina. Observação: a sincronização propaga exclusões, portanto protege contra perda do equipamento, não contra apagar por engano"
+    }
+  ],
+  "rto_ms": 1739,
+  "rto_limite_ms": 14400000,
+  "rpo_horas": 24,
+  "arquivo": "C:\\Users\\gabri\\OneDrive\\Backups\\JabCar\\jabcar-2026-10-26-17-46-19.sql"
+}

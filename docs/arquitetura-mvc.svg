@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Segoe UI, Arial, sans-serif">
+  <title>Arquitetura MVC do sistema JabCar</title>
+  <desc>Diagrama das camadas View (React), Controller (Node.js/Express) e Model (MariaDB/MySQL) e do fluxo de uma requisicao.</desc>
+
+  <rect width="900" height="620" fill="#ffffff"/>
+
+  <text x="450" y="34" text-anchor="middle" font-size="19" font-weight="600" fill="#0d4f4a">
+    JabCar — arquitetura em camadas (padrao MVC)
+  </text>
+  <text x="450" y="54" text-anchor="middle" font-size="12" fill="#5c6b68">
+    Aplicacao web cliente-servidor: SPA em React consumindo API REST em Node.js/Express sobre MariaDB/MySQL
+  </text>
+
+  <!-- ============ VIEW ============ -->
+  <rect x="40" y="78" width="820" height="122" rx="10" fill="#e9f2f0" stroke="#0d4f4a" stroke-width="1.5"/>
+  <rect x="40" y="78" width="6" height="122" rx="3" fill="#0d4f4a"/>
+  <text x="62" y="102" font-size="14" font-weight="700" fill="#0d4f4a">VIEW — apresentacao</text>
+  <text x="62" y="120" font-size="11.5" fill="#4a5a58">React.js (SPA) · Vite · React Router · shadcn/ui — pasta web/src</text>
+
+  <rect x="62" y="132" width="176" height="52" rx="7" fill="#ffffff" stroke="#a9c8c3"/>
+  <text x="150" y="152" text-anchor="middle" font-size="11.5" font-weight="600" fill="#12312e">pages/</text>
+  <text x="150" y="169" text-anchor="middle" font-size="10.5" fill="#5c6b68">telas por ator do sistema</text>
+
+  <rect x="250" y="132" width="176" height="52" rx="7" fill="#ffffff" stroke="#a9c8c3"/>
+  <text x="338" y="152" text-anchor="middle" font-size="11.5" font-weight="600" fill="#12312e">components/ui/</text>
+  <text x="338" y="169" text-anchor="middle" font-size="10.5" fill="#5c6b68">componentes reutilizaveis</text>
+
+  <rect x="438" y="132" width="176" height="52" rx="7" fill="#ffffff" stroke="#a9c8c3"/>
+  <text x="526" y="152" text-anchor="middle" font-size="11.5" font-weight="600" fill="#12312e">auth.jsx</text>
+  <text x="526" y="169" text-anchor="middle" font-size="10.5" fill="#5c6b68">sessao e controle de acesso</text>
+
+  <rect x="626" y="132" width="212" height="52" rx="7" fill="#ffffff" stroke="#a9c8c3"/>
+  <text x="732" y="152" text-anchor="middle" font-size="11.5" font-weight="600" fill="#12312e">api.js</text>
+  <text x="732" y="169" text-anchor="middle" font-size="10.5" fill="#5c6b68">cliente HTTP (fetch + JWT)</text>
+
+  <!-- seta View -> Controller -->
+  <line x1="450" y1="200" x2="450" y2="232" stroke="#0d4f4a" stroke-width="2"/>
+  <polygon points="450,240 445,230 455,230" fill="#0d4f4a"/>
+  <text x="462" y="216" font-size="10.5" fill="#0d4f4a">HTTP/JSON — requisicao autenticada (Bearer JWT)</text>
+  <line x1="360" y1="238" x2="360" y2="206" stroke="#b8860b" stroke-width="2" stroke-dasharray="5 3"/>
+  <polygon points="360,198 355,208 365,208" fill="#b8860b"/>
+  <text x="130" y="222" font-size="10.5" fill="#8a5d0a">resposta JSON</text>
+
+  <!-- ============ CONTROLLER ============ -->
+  <rect x="40" y="246" width="820" height="180" rx="10" fill="#fdf4e3" stroke="#b8860b" stroke-width="1.5"/>
+  <rect x="40" y="246" width="6" height="180" rx="3" fill="#b8860b"/>
+  <text x="62" y="270" font-size="14" font-weight="700" fill="#8a5d0a">CONTROLLER — logica de negocio</text>
+  <text x="62" y="288" font-size="11.5" fill="#6b5a3a">Node.js + Express.js — pasta server/src</text>
+
+  <rect x="62" y="300" width="176" height="44" rx="7" fill="#ffffff" stroke="#e0c78a"/>
+  <text x="150" y="318" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4a3c17">routes/</text>
+  <text x="150" y="334" text-anchor="middle" font-size="10.5" fill="#7a6a4a">mapeia URL → acao</text>
+
+  <rect x="250" y="300" width="176" height="44" rx="7" fill="#ffffff" stroke="#e0c78a"/>
+  <text x="338" y="318" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4a3c17">middlewares/</text>
+  <text x="338" y="334" text-anchor="middle" font-size="10.5" fill="#7a6a4a">autenticacao, RBAC, erros</text>
+
+  <rect x="438" y="300" width="176" height="44" rx="7" fill="#ffffff" stroke="#e0c78a"/>
+  <text x="526" y="318" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4a3c17">controllers/</text>
+  <text x="526" y="334" text-anchor="middle" font-size="10.5" fill="#7a6a4a">regras e validacoes</text>
+
+  <rect x="626" y="300" width="212" height="44" rx="7" fill="#ffffff" stroke="#e0c78a"/>
+  <text x="732" y="318" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4a3c17">services/</text>
+  <text x="732" y="334" text-anchor="middle" font-size="10.5" fill="#7a6a4a">rotinas do ator Sistema</text>
+
+  <rect x="62" y="356" width="776" height="54" rx="7" fill="#ffffff" stroke="#e0c78a"/>
+  <text x="76" y="375" font-size="11" font-weight="600" fill="#4a3c17">Controllers implementados</text>
+  <text x="76" y="392" font-size="10.5" fill="#7a6a4a">
+    AuthController · DashboardController · FrotaController · CustosController · SolicitacaoController
+  </text>
+  <text x="76" y="405" font-size="10.5" fill="#7a6a4a">
+    ViagemController · AdminController · RelatorioController · PublicoController
+  </text>
+
+  <!-- seta Controller -> Model -->
+  <line x1="450" y1="426" x2="450" y2="458" stroke="#0d4f4a" stroke-width="2"/>
+  <polygon points="450,466 445,456 455,456" fill="#0d4f4a"/>
+  <text x="462" y="442" font-size="10.5" fill="#0d4f4a">consultas parametrizadas (mysql2)</text>
+  <line x1="360" y1="464" x2="360" y2="432" stroke="#b8860b" stroke-width="2" stroke-dasharray="5 3"/>
+  <polygon points="360,424 355,434 365,434" fill="#b8860b"/>
+  <text x="196" y="448" font-size="10.5" fill="#8a5d0a">registros</text>
+
+  <!-- ============ MODEL ============ -->
+  <rect x="40" y="472" width="820" height="126" rx="10" fill="#eaf0ef" stroke="#3f6b66" stroke-width="1.5"/>
+  <rect x="40" y="472" width="6" height="126" rx="3" fill="#3f6b66"/>
+  <text x="62" y="496" font-size="14" font-weight="700" fill="#2c4f4b">MODEL — dados e persistencia</text>
+  <text x="62" y="514" font-size="11.5" fill="#4a5a58">MariaDB 10.4 / MySQL 8 — pasta server/src/models e server/src/database</text>
+
+  <rect x="62" y="526" width="240" height="56" rx="7" fill="#ffffff" stroke="#a9bdba"/>
+  <text x="182" y="545" text-anchor="middle" font-size="11.5" font-weight="600" fill="#12312e">models/</text>
+  <text x="182" y="561" text-anchor="middle" font-size="10.5" fill="#5c6b68">Usuario · Veiculo · Solicitacao</text>
+  <text x="182" y="574" text-anchor="middle" font-size="10.5" fill="#5c6b68">Viagem · Custos · Sistema</text>
+
+  <rect x="314" y="526" width="240" height="56" rx="7" fill="#ffffff" stroke="#a9bdba"/>
+  <text x="434" y="545" text-anchor="middle" font-size="11.5" font-weight="600" fill="#12312e">ModeloBase</text>
+  <text x="434" y="561" text-anchor="middle" font-size="10.5" fill="#5c6b68">operacoes CRUD comuns</text>
+  <text x="434" y="574" text-anchor="middle" font-size="10.5" fill="#5c6b68">herdadas por cada entidade</text>
+
+  <rect x="566" y="526" width="272" height="56" rx="7" fill="#ffffff" stroke="#a9bdba"/>
+  <text x="702" y="545" text-anchor="middle" font-size="11.5" font-weight="600" fill="#12312e">Banco de dados MySQL</text>
+  <text x="702" y="561" text-anchor="middle" font-size="10.5" fill="#5c6b68">26 tabelas · integridade referencial</text>
+  <text x="702" y="574" text-anchor="middle" font-size="10.5" fill="#5c6b68">schema.sql · pool de conexoes</text>
+
+</svg>

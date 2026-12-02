@@ -1,0 +1,112 @@
+{
+  "limite": 3,
+  "fluxos": [
+    {
+      "fluxo": "Criar solicitação (Solicitante, pelo atalho do painel)",
+      "comparacao": false,
+      "acoes": 3,
+      "ms": 889,
+      "passos": [
+        {
+          "n": 1,
+          "descricao": "clicar em \"Nova solicitação\" no painel",
+          "ms": 345
+        },
+        {
+          "n": 2,
+          "descricao": "preencher: dados da viagem e passageiro",
+          "ms": 192
+        },
+        {
+          "n": 3,
+          "descricao": "clicar em \"Enviar solicitação\"",
+          "ms": 351
+        }
+      ]
+    },
+    {
+      "fluxo": "Criar solicitação (caminho longo, pelo menu)",
+      "comparacao": true,
+      "acoes": 4,
+      "ms": 957,
+      "passos": [
+        {
+          "n": 1,
+          "descricao": "clicar em \"Solicitações\" no menu",
+          "ms": 255
+        },
+        {
+          "n": 2,
+          "descricao": "clicar em \"Nova solicitação\"",
+          "ms": 173
+        },
+        {
+          "n": 3,
+          "descricao": "preencher: dados da viagem e passageiro",
+          "ms": 113
+        },
+        {
+          "n": 4,
+          "descricao": "clicar em \"Enviar solicitação\"",
+          "ms": 416
+        }
+      ]
+    },
+    {
+      "fluxo": "Aprovar solicitação (Coordenação)",
+      "comparacao": false,
+      "acoes": 3,
+      "ms": 981,
+      "passos": [
+        {
+          "n": 1,
+          "descricao": "abrir a tela de Solicitações",
+          "ms": 308
+        },
+        {
+          "n": 2,
+          "descricao": "clicar em \"Aprovar\"",
+          "ms": 149
+        },
+        {
+          "n": 3,
+          "descricao": "confirmar a decisão",
+          "ms": 504
+        }
+      ]
+    },
+    {
+      "fluxo": "Consultar agenda do dia (Motorista)",
+      "comparacao": false,
+      "acoes": 0,
+      "ms": 14,
+      "passos": []
+    },
+    {
+      "fluxo": "Abrir calendário de viagens (Coordenação)",
+      "comparacao": false,
+      "acoes": 1,
+      "ms": 288,
+      "passos": [
+        {
+          "n": 1,
+          "descricao": "clicar em \"Viagens\"",
+          "ms": 288
+        }
+      ]
+    },
+    {
+      "fluxo": "Abrir situação da frota (Coordenação)",
+      "comparacao": false,
+      "acoes": 1,
+      "ms": 232,
+      "passos": [
+        {
+          "n": 1,
+          "descricao": "clicar em \"Frota\"",
+          "ms": 232
+        }
+      ]
+    }
+  ]
+}

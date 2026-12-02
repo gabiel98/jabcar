@@ -1,0 +1,53 @@
+resolucao;tela;janela_px;conteudo_px;transbordo_px;elemento
+320x568 (piso do requisito);Login;320;320;0;-
+320x568 (piso do requisito);Painel;320;320;0;-
+320x568 (piso do requisito);Solicitações;320;320;0;-
+320x568 (piso do requisito);Viagens;320;320;0;-
+320x568 (piso do requisito);Frota;320;320;0;-
+320x568 (piso do requisito);Manutenção;320;320;0;-
+320x568 (piso do requisito);Abastecimento;320;320;0;-
+320x568 (piso do requisito);Licenciamento;320;320;0;-
+320x568 (piso do requisito);Usuários;320;320;0;-
+320x568 (piso do requisito);Relatórios;320;320;0;-
+320x568 (piso do requisito);Administração;320;320;0;-
+320x568 (piso do requisito);Perfil;320;320;0;-
+320x568 (piso do requisito);Confirmação de presença;320;320;0;-
+768x1024 (tablet);Login;768;768;0;-
+768x1024 (tablet);Painel;768;768;0;-
+768x1024 (tablet);Solicitações;768;768;0;-
+768x1024 (tablet);Viagens;768;768;0;-
+768x1024 (tablet);Frota;768;768;0;-
+768x1024 (tablet);Manutenção;768;768;0;-
+768x1024 (tablet);Abastecimento;768;768;0;-
+768x1024 (tablet);Licenciamento;768;768;0;-
+768x1024 (tablet);Usuários;768;768;0;-
+768x1024 (tablet);Relatórios;768;768;0;-
+768x1024 (tablet);Administração;768;768;0;-
+768x1024 (tablet);Perfil;768;768;0;-
+768x1024 (tablet);Confirmação de presença;768;768;0;-
+1366x768 (notebook);Login;1366;1366;0;-
+1366x768 (notebook);Painel;1366;1366;0;-
+1366x768 (notebook);Solicitações;1366;1366;0;-
+1366x768 (notebook);Viagens;1366;1366;0;-
+1366x768 (notebook);Frota;1366;1366;0;-
+1366x768 (notebook);Manutenção;1366;1366;0;-
+1366x768 (notebook);Abastecimento;1366;1366;0;-
+1366x768 (notebook);Licenciamento;1366;1366;0;-
+1366x768 (notebook);Usuários;1366;1366;0;-
+1366x768 (notebook);Relatórios;1366;1366;0;-
+1366x768 (notebook);Administração;1366;1366;0;-
+1366x768 (notebook);Perfil;1366;1366;0;-
+1366x768 (notebook);Confirmação de presença;1366;1366;0;-
+1920x1080 (teto do requisito);Login;1920;1920;0;-
+1920x1080 (teto do requisito);Painel;1920;1920;0;-
+1920x1080 (teto do requisito);Solicitações;1920;1920;0;-
+1920x1080 (teto do requisito);Viagens;1920;1920;0;-
+1920x1080 (teto do requisito);Frota;1920;1920;0;-
+1920x1080 (teto do requisito);Manutenção;1920;1920;0;-
+1920x1080 (teto do requisito);Abastecimento;1920;1920;0;-
+1920x1080 (teto do requisito);Licenciamento;1920;1920;0;-
+1920x1080 (teto do requisito);Usuários;1920;1920;0;-
+1920x1080 (teto do requisito);Relatórios;1920;1920;0;-
+1920x1080 (teto do requisito);Administração;1920;1920;0;-
+1920x1080 (teto do requisito);Perfil;1920;1920;0;-
+1920x1080 (teto do requisito);Confirmação de presença;1920;1920;0;-

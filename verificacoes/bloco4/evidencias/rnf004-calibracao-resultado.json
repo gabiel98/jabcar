@@ -1,0 +1,41 @@
+{
+  "inicio": "2026-10-14T16:53:00.579Z",
+  "fim": "2026-10-14T19:29:03.868Z",
+  "sondas": 1688,
+  "intervalo_s": 5,
+  "url": "http://localhost:3333/api/health",
+  "observado_ms": 8443410,
+  "manutencao_ms": 0,
+  "base_ms": 8443410,
+  "indisponivel_ms": 45126,
+  "percentual": 99.46554768748645,
+  "alvo": 99.9,
+  "atende": false,
+  "interrupcoes": [
+    {
+      "de": "2026-10-14T19:08:07.742Z",
+      "ate": "2026-10-14T19:08:32.825Z",
+      "segundos": 25,
+      "detalhe": "fetch failed"
+    },
+    {
+      "de": "2026-10-14T19:28:43.825Z",
+      "ate": "2026-10-14T19:29:03.868Z",
+      "segundos": 20,
+      "detalhe": "fetch failed"
+    }
+  ],
+  "janelas": [],
+  "lacunas": [
+    {
+      "de": "2026-10-14T19:10:48.543Z",
+      "ate": "2026-10-14T19:25:31.581Z",
+      "segundos": 883
+    },
+    {
+      "de": "2026-10-14T19:27:06.820Z",
+      "ate": "2026-10-14T19:27:43.661Z",
+      "segundos": 37
+    }
+  ]
+}

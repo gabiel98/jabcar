@@ -1,0 +1,56 @@
+{
+  "data": "2026-10-26T17:46:05.288Z",
+  "api": "http://localhost:3333/api",
+  "repeticoes_por_rota": 7,
+  "medicoes": [
+    {
+      "rota": "/relatorios/consumo",
+      "descricao": "consumo por veículo",
+      "sem_cache_ms": 4.61,
+      "com_cache_ms": 4.02,
+      "reducao_percentual": 13,
+      "repeticoes": 7,
+      "todas_do_cache": true
+    },
+    {
+      "rota": "/relatorios/frota",
+      "descricao": "situação da frota",
+      "sem_cache_ms": 4.9,
+      "com_cache_ms": 3.28,
+      "reducao_percentual": 33,
+      "repeticoes": 7,
+      "todas_do_cache": true
+    },
+    {
+      "rota": "/relatorios/manutencao",
+      "descricao": "manutenções por período",
+      "sem_cache_ms": 6.38,
+      "com_cache_ms": 3.06,
+      "reducao_percentual": 52.1,
+      "repeticoes": 7,
+      "todas_do_cache": true
+    },
+    {
+      "rota": "/relatorios/pendencias",
+      "descricao": "pendências abertas",
+      "sem_cache_ms": 4.48,
+      "com_cache_ms": 2.56,
+      "reducao_percentual": 42.8,
+      "repeticoes": 7,
+      "todas_do_cache": true
+    },
+    {
+      "rota": "/relatorios/movimentacao",
+      "descricao": "movimentação de viagens",
+      "sem_cache_ms": 8.49,
+      "com_cache_ms": 3.31,
+      "reducao_percentual": 61.1,
+      "repeticoes": 7,
+      "todas_do_cache": true
+    }
+  ],
+  "reducao_mediana_percentual": 42.8,
+  "rotas_servidas_do_cache": 5,
+  "rotas_medidas": 5,
+  "problemas": []
+}

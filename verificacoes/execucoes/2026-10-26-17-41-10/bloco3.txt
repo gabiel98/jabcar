@@ -1,0 +1,127 @@
+
+Running 38 tests using 1 worker
+
+  ✓   1 [desktop] › verificacoes\bloco3\rf030-autocompletar.spec.js:32:3 › RF030 - sugestão de endereço › digitar no destino traz sugestões do serviço de endereços (7.7s)
+  ✓   2 [desktop] › verificacoes\bloco3\rf030-autocompletar.spec.js:77:3 › RF030 - sugestão de endereço › uma tecla por consulta não acontece: a busca espera a digitação parar (4.2s)
+  ✓   3 [desktop] › verificacoes\bloco3\rf030-autocompletar.spec.js:101:3 › RF030 - sugestão de endereço › escolher uma sugestão preenche o campo com o endereço completo (4.9s)
+  ✓   4 [desktop] › verificacoes\bloco3\rf030-autocompletar.spec.js:127:3 › RF030 - sugestão de endereço › o campo aceita texto que o serviço não conhece (3.3s)
+  ✓   5 [desktop] › verificacoes\bloco3\rf030-autocompletar.spec.js:148:3 › RF030 - sugestão de endereço › a lista é operável pelo teclado (3.2s)
+  ✓   6 [desktop] › verificacoes\bloco3\rf030-autocompletar.spec.js:175:3 › RF030 - sugestão de endereço › Esc fecha a lista sem alterar o que foi digitado (3.1s)
+  ✓   7 [desktop] › verificacoes\bloco3\rnf002-responsivo.spec.js:99:7 › RNF002 - layout adaptável a partir de 320 px › 320x568 (piso do requisito) › todas as telas principais sem transbordo horizontal (14.2s)
+  ✓   8 [desktop] › verificacoes\bloco3\rnf002-responsivo.spec.js:157:7 › RNF002 - layout adaptável a partir de 320 px › 320x568 (piso do requisito) › navegação alcançável na resolução (1.7s)
+  ✓   9 [desktop] › verificacoes\bloco3\rnf002-responsivo.spec.js:99:7 › RNF002 - layout adaptável a partir de 320 px › 768x1024 (tablet) › todas as telas principais sem transbordo horizontal (14.4s)
+  ✓  10 [desktop] › verificacoes\bloco3\rnf002-responsivo.spec.js:157:7 › RNF002 - layout adaptável a partir de 320 px › 768x1024 (tablet) › navegação alcançável na resolução (2.1s)
+  ✓  11 [desktop] › verificacoes\bloco3\rnf002-responsivo.spec.js:99:7 › RNF002 - layout adaptável a partir de 320 px › 1366x768 (notebook) › todas as telas principais sem transbordo horizontal (13.8s)
+  ✓  12 [desktop] › verificacoes\bloco3\rnf002-responsivo.spec.js:157:7 › RNF002 - layout adaptável a partir de 320 px › 1366x768 (notebook) › navegação alcançável na resolução (1.7s)
+  ✓  13 [desktop] › verificacoes\bloco3\rnf002-responsivo.spec.js:99:7 › RNF002 - layout adaptável a partir de 320 px › 1920x1080 (teto do requisito) › todas as telas principais sem transbordo horizontal (13.6s)
+
+Medições do RNF002 em evidencias/rnf002-medicoes.csv (52 linhas)
+  ✓  14 [desktop] › verificacoes\bloco3\rnf002-responsivo.spec.js:157:7 › RNF002 - layout adaptável a partir de 320 px › 1920x1080 (teto do requisito) › navegação alcançável na resolução (1.8s)
+
+Criar solicitação (Solicitante, pelo atalho do painel): 3 ação(ões), 0.9s
+   1. clicar em "Nova solicitação" no painel (345ms)
+   2. preencher: dados da viagem e passageiro (192ms)
+   3. clicar em "Enviar solicitação" (351ms)
+  ✓  15 [desktop] › verificacoes\bloco3\rnf003-fluxos.spec.js:78:3 › RNF003 - fluxos essenciais em até três ações › Solicitante cria uma solicitação de veículo (2.6s)
+
+Criar solicitação (caminho longo, pelo menu): 4 ação(ões), 1.0s
+   1. clicar em "Solicitações" no menu (255ms)
+   2. clicar em "Nova solicitação" (173ms)
+   3. preencher: dados da viagem e passageiro (113ms)
+   4. clicar em "Enviar solicitação" (416ms)
+   (caminho longo: 4 ações — registrado para comparação, sem imposição de limite)
+  ✓  16 [desktop] › verificacoes\bloco3\rnf003-fluxos.spec.js:125:3 › RNF003 - fluxos essenciais em até três ações › Solicitante cria solicitação pelo menu (comparação, sem limite) (2.6s)
+
+Aprovar solicitação (Coordenação): 3 ação(ões), 1.0s
+   1. abrir a tela de Solicitações (308ms)
+   2. clicar em "Aprovar" (149ms)
+   3. confirmar a decisão (504ms)
+  ✓  17 [desktop] › verificacoes\bloco3\rnf003-fluxos.spec.js:158:3 › RNF003 - fluxos essenciais em até três ações › Coordenação decide uma solicitação pendente (2.6s)
+
+Consultar agenda do dia (Motorista): 0 ação(ões), 0.0s
+  ✓  18 [desktop] › verificacoes\bloco3\rnf003-fluxos.spec.js:195:3 › RNF003 - fluxos essenciais em até três ações › Motorista consulta a agenda do dia (1.6s)
+
+Abrir calendário de viagens (Coordenação): 1 ação(ões), 0.3s
+   1. clicar em "Viagens" (288ms)
+  ✓  19 [desktop] › verificacoes\bloco3\rnf003-fluxos.spec.js:209:3 › RNF003 - fluxos essenciais em até três ações › Coordenação consulta o calendário de viagens (1.9s)
+
+Abrir situação da frota (Coordenação): 1 ação(ões), 0.2s
+   1. clicar em "Frota" (232ms)
+
+--- RNF003, resumo ---
+ 3 ação(ões)  0.9s  Criar solicitação (Solicitante, pelo atalho do painel)
+ 4 ação(ões)  1.0s  Criar solicitação (caminho longo, pelo menu)
+ 3 ação(ões)  1.0s  Aprovar solicitação (Coordenação)
+ 0 ação(ões)  0.0s  Consultar agenda do dia (Motorista)
+ 1 ação(ões)  0.3s  Abrir calendário de viagens (Coordenação)
+ 1 ação(ões)  0.2s  Abrir situação da frota (Coordenação)
+
+Tabela em evidencias/rnf003-fluxos.csv
+A solicitação criada pelo teste tem destino "[RNF003] Verificacao automatizada" e pode ser localizada pela busca.
+  ✓  20 [desktop] › verificacoes\bloco3\rnf003-fluxos.spec.js:224:3 › RNF003 - fluxos essenciais em até três ações › Coordenação consulta a situação da frota (2.0s)
+  ✓  21 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Login (2.8s)
+  ✓  22 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Painel (4.8s)
+  ✓  23 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Solicitações (5.6s)
+  ✓  24 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Viagens (5.3s)
+  ✓  25 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Frota (4.7s)
+  ✓  26 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Manutenção (4.3s)
+  ✓  27 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Abastecimento (6.0s)
+  ✓  28 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Licenciamento (4.3s)
+  ✓  29 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Usuários (4.6s)
+  ✓  30 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Relatórios (4.3s)
+  ✓  31 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Administração (4.1s)
+  ✓  32 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Perfil (3.8s)
+  ✓  33 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:56:5 › RNF010 - WCAG nível A nas telas críticas › Confirmação de presença (2.7s)
+  ✓  34 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:101:3 › RNF010 - navegação por teclado › a tela de login é operável só com o teclado (1.4s)
+  ✓  35 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:141:3 › RNF010 - navegação por teclado › o login pode ser enviado com Enter (969ms)
+  ✓  36 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:194:5 › RNF010 - navegação por teclado › o fluxo de solicitação de veículo é percorrível pelo teclado (3.0s)
+  ✓  37 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:194:5 › RNF010 - navegação por teclado › o fluxo de agenda de viagens é percorrível pelo teclado (3.1s)
+
+--- RNF010, resumo por tela ---
+Login            nível A:  0  contraste (AA, informativo): 1
+Painel           nível A:  0  contraste (AA, informativo): 1
+Solicitações     nível A:  0  contraste (AA, informativo): 1
+Viagens          nível A:  0  contraste (AA, informativo): 1
+Frota            nível A:  0  contraste (AA, informativo): 1
+Manutenção       nível A:  0  contraste (AA, informativo): 1
+Abastecimento    nível A:  0  contraste (AA, informativo): 1
+Licenciamento    nível A:  0  contraste (AA, informativo): 1
+Usuários         nível A:  0  contraste (AA, informativo): 1
+Relatórios       nível A:  0  contraste (AA, informativo): 1
+Administração    nível A:  0  contraste (AA, informativo): 1
+Perfil           nível A:  0  contraste (AA, informativo): 1
+Confirmação de presença nível A:  0  contraste (AA, informativo): 0
+
+Total: 0 violações de nível A (alvo do requisito), 12 apontamentos de contraste.
+
+--- contraste (AA), agrupado por elemento ---
+  1 tela(s): .text-warning | .ml-1 | .border-warning\/40 > .truncate.text-muted-foreground
+     em: Login
+  1 tela(s): li:nth-child(1) > .bg-warning\/15.dark\:text-warning.text-warning | li:nth-child(3) > .bg-warning\/15.dark\:text-warning.text-warning | li:nth-child(5) > .bg-warning\/15.dark\:text-warning.text-warning
+     em: Painel
+  1 tela(s): .border-l-success.border-l-4.transition-shadow:nth-child(1) > .space-y-3.p-5 > .justify-between.items-start.gap-3 > .bg-success\/15.dark\:text-success.px-2 | .border-l-warning.border-l-4.transition-shadow:nth-child(2) > .space-y-3.p-5 > .justify-between.items-start.gap-3 > .bg-warning\/15.dark\:text-warning.text-warning | .border-l-success.border-l-4.transition-shadow:nth-child(3) > .space-y-3.p-5 > .justify-between.items-start.gap-3 > .bg-success\/15.dark\:text-success.px-2
+     em: Solicitações
+  1 tela(s): .bg-muted\/30.border-r.border-b:nth-child(1) > .text-muted-foreground\/60.h-6.w-6 | .bg-muted\/30.border-r.border-b:nth-child(2) > .text-muted-foreground\/60.h-6.w-6 | .bg-muted\/30.border-r.border-b:nth-child(3) > .text-muted-foreground\/60.h-6.w-6
+     em: Viagens
+  1 tela(s): #radix-\:r5\:-trigger-garagens | tr:nth-child(1) > td:nth-child(6) > .bg-success\/15.text-success.dark\:text-success | tr:nth-child(1) > td:nth-child(7) > .bg-success\/15.text-success.dark\:text-success
+     em: Frota
+  1 tela(s): #radix-\:r5\:-trigger-itens | #radix-\:r5\:-trigger-importar | tr:nth-child(1) > td:nth-child(3) > .bg-warning\/15.dark\:text-warning.text-warning
+     em: Manutenção
+  1 tela(s): #radix-\:r5\:-trigger-postos | #radix-\:r5\:-trigger-importar
+     em: Abastecimento
+  1 tela(s): #radix-\:r5\:-trigger-multas | .bg-success\/15 | tr:nth-child(3) > td:nth-child(5) > .bg-warning\/15.dark\:text-warning.text-warning
+     em: Licenciamento
+  1 tela(s): tr:nth-child(1) > td:nth-child(3) > .bg-muted.px-2.py-0\.5 | tr:nth-child(1) > td:nth-child(5) > .bg-success\/15.text-success.dark\:text-success | tr:nth-child(2) > td:nth-child(3) > .bg-muted.px-2.py-0\.5
+     em: Usuários
+  1 tela(s): #radix-\:r5\:-trigger-pendencias | #radix-\:r5\:-trigger-frota | #radix-\:r5\:-trigger-manutencao
+     em: Relatórios
+  1 tela(s): #radix-\:r5\:-trigger-auditoria | #radix-\:r5\:-trigger-permissoes | #radix-\:r5\:-trigger-regras
+     em: Administração
+  1 tela(s): .bg-muted | .gap-1.sm\:flex-row.sm\:gap-3:nth-child(1) > .flex-1.min-w-0 > .font-semibold > .bg-warning\/15.dark\:text-warning.ml-2 | .gap-1.sm\:flex-row.sm\:gap-3:nth-child(2) > .flex-1.min-w-0 > .font-semibold > .bg-warning\/15.dark\:text-warning.ml-2
+     em: Perfil
+
+  12 elemento(s) distinto(s) em 12 apontamento(s).
+Detalhe em evidencias/rnf010-acessibilidade.json
+  ✓  38 [desktop] › verificacoes\bloco3\rnf010-acessibilidade.spec.js:218:3 › RNF010 - navegação por teclado › a confirmação de presença é percorrível pelo teclado (1.9s)
+
+  38 passed (2.9m)

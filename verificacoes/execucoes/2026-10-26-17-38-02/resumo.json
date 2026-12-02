@@ -1,0 +1,130 @@
+{
+  "inicio": "2026-10-26T17:38:02.113Z",
+  "fim": "2026-10-26T17:38:23.688Z",
+  "duracao_s": 19,
+  "modo": "completo (sem RNF004)",
+  "blocos": [
+    {
+      "id": "lint",
+      "nome": "Análise estática (RNF009)",
+      "mede": "erros e avisos em todo o JavaScript do servidor e da interface",
+      "apoio": false,
+      "ok": true,
+      "codigo": 0,
+      "segundos": 16,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\lint.txt"
+    },
+    {
+      "id": "rnf",
+      "nome": "Bloco 1 — autorização, criptografia, camadas e importação",
+      "mede": "matriz de 195 combinações, política de senha, hash das senhas, separação em camadas e importação de 10.000 registros",
+      "apoio": false,
+      "ok": false,
+      "codigo": 1,
+      "segundos": 0,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\rnf.txt"
+    },
+    {
+      "id": "bloco3",
+      "nome": "Bloco 3 — responsividade, fluxos e acessibilidade",
+      "mede": "52 medições de transbordo, seis fluxos, 13 telas auditadas e quatro percursos de teclado",
+      "apoio": false,
+      "ok": false,
+      "codigo": 1,
+      "segundos": 2,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\bloco3.txt"
+    },
+    {
+      "id": "rnf001",
+      "nome": "RNF001 — tempo de resposta sob carga",
+      "mede": "p95 das rotas críticas e gerais, com 40 usuários virtuais",
+      "apoio": false,
+      "ok": false,
+      "codigo": 4294967295,
+      "segundos": 0,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\rnf001.txt"
+    },
+    {
+      "id": "rnf001:cache",
+      "nome": "RNF001 — efeito do cache",
+      "mede": "origem da resposta, redução do tempo e invalidação após escrita",
+      "apoio": false,
+      "ok": false,
+      "codigo": 1,
+      "segundos": 0,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\rnf001-cache.txt"
+    },
+    {
+      "id": "rnf012",
+      "nome": "RNF012 — escalabilidade",
+      "mede": "500 usuários concorrentes e 1.000 criações de solicitação",
+      "apoio": false,
+      "ok": false,
+      "codigo": 4294967295,
+      "segundos": 0,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\rnf012.txt"
+    },
+    {
+      "id": "limpar",
+      "nome": "Limpeza dos registros criados pela carga",
+      "mede": "nada — devolve a base ao estado da carga de demonstração",
+      "apoio": true,
+      "ok": false,
+      "codigo": 4294963238,
+      "segundos": 1,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\limpar.txt"
+    },
+    {
+      "id": "rnf006",
+      "nome": "RNF006 — segurança",
+      "mede": "vulnerabilidades nas três pastas e 33 verificações contra a aplicação no ar",
+      "apoio": false,
+      "ok": false,
+      "codigo": 1,
+      "segundos": 0,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\rnf006.txt"
+    },
+    {
+      "id": "rnf005",
+      "nome": "RNF005 — backup e recuperação",
+      "mede": "ciclo completo de cópia e restauração, com RTO",
+      "apoio": false,
+      "ok": false,
+      "codigo": 1,
+      "segundos": 0,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\rnf005.txt"
+    },
+    {
+      "id": "rnf004",
+      "nome": "RNF004 — disponibilidade, janela de 24 h",
+      "mede": "percentual de tempo em que a aplicação respondeu, com sondagem a cada 5 segundos",
+      "apoio": false,
+      "ok": false,
+      "codigo": 1,
+      "segundos": 0,
+      "saida": "verificacoes\\execucoes\\2026-10-26-17-38-02\\rnf004.txt"
+    }
+  ],
+  "aprovados": 1,
+  "total": 10,
+  "rnf004_observacao_anterior": {
+    "percentual": 99.943382282292,
+    "alvo": 99.9,
+    "atende": true,
+    "observado_h": 15.18,
+    "interrupcoes": 4,
+    "indisponivel_s": 31,
+    "quando": "2026-10-15T20:24:41.466Z"
+  },
+  "evidencias_atualizadas": {
+    "rnf001-ultimo.json": "verificacoes\\bloco4\\evidencias\\rnf001-ultimo.json",
+    "rnf001-cache.json": "verificacoes\\bloco4\\evidencias\\rnf001-cache.json",
+    "rnf012-ultimo.json": "verificacoes\\bloco4\\evidencias\\rnf012-ultimo.json",
+    "rnf005-resultado.json": "verificacoes\\bloco4\\evidencias\\rnf005-resultado.json",
+    "rnf006-resultado.json": "verificacoes\\bloco4\\evidencias\\rnf006-resultado.json",
+    "rnf002-medicoes.csv": "verificacoes\\bloco3\\evidencias\\rnf002-medicoes.csv",
+    "rnf003-fluxos.csv": "verificacoes\\bloco3\\evidencias\\rnf003-fluxos.csv",
+    "rnf010-acessibilidade.json": "verificacoes\\bloco3\\evidencias\\rnf010-acessibilidade.json",
+    "resultado.json": "verificacoes\\bloco3\\evidencias\\resultado.json"
+  }
+}

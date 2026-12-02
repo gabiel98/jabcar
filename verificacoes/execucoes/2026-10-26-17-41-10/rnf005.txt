@@ -1,0 +1,50 @@
+====================================================================
+RNF005 - ciclo de backup e restauração
+Banco de origem: jabcar em localhost:3306
+Banco de restauração: jabcar_restauracao_teste (criado e descartado)
+====================================================================
+
+Destino da cópia: <PASTA-DE-BACKUP>
+
+[1] Contagem antes da cópia
+      usuarios       9
+      veiculos       8
+      solicitacoes   8
+      viagens        6
+      passageiros    29
+      auditoria      10243
+
+[2] Geração da cópia
+  ok   geração da cópia (0.5s) — 3.45 MB em <PASTA-DE-BACKUP>\jabcar-2026-10-26-17-46-19.sql
+
+[3] Restauração em banco separado
+  ok   restauração (1.3s) — banco jabcar_restauracao_teste reconstruído
+
+[4] Conferência do conteúdo restaurado
+  ok   tabela usuarios — 9 antes, 9 depois
+  ok   tabela veiculos — 8 antes, 8 depois
+  ok   tabela solicitacoes — 8 antes, 8 depois
+  ok   tabela viagens — 6 antes, 6 depois
+  ok   tabela passageiros — 29 antes, 29 depois
+  ok   tabela auditoria — 10243 antes, 10243 depois
+  ok   dados cifrados preservados — 3 CNH no formato enc:v1:
+
+[5] Condições do requisito que não se medem por execução
+  ok   rotina diária agendada — tarefa "JabCar-Backup" ativa, chamando npm run backup
+  ok   cópia fora do alcance de uma falha do equipamento — <PASTA-DE-BACKUP> é pasta sincronizada: a cópia existe também fora da máquina. Observação: a sincronização propaga exclusões, portanto protege contra perda do equipamento, não contra apagar por engano
+
+====================================================================
+RTO medido: 1.7s (cópia 0.5s + restauração 1.3s)
+Limite do requisito: 4 horas (14400s)
+Margem: 99.99%
+
+RPO: 24 horas, decorrente da cópia diária — não é resultado desta medição,
+e vale apenas enquanto a rotina agendada estiver ativa.
+
+Ressalva para a monografia: o RTO acima é o tempo de máquina. O RTO real
+inclui perceber a falha, decidir restaurar e conseguir acesso ao servidor,
+que não se cronometram aqui. A folga de margem é o que cobre essa diferença.
+
+Banco jabcar_restauracao_teste descartado. A cópia foi mantida em <PASTA-DE-BACKUP>\jabcar-2026-10-26-17-46-19.sql
+
+Relatório em verificacoes/bloco4/evidencias/rnf005-resultado.json

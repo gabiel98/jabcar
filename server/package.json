@@ -1,0 +1,40 @@
+{
+  "name": "jabcar-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "JabCar - camadas Model e Controller (MVC)",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "migrar": "node src/database/migrar.js",
+    "seed": "node src/database/seed.js",
+    "acentuar": "node src/database/acentuar.js",
+    "limpar-testes": "node src/database/limpar-testes.js",
+    "usuario-banco": "node src/database/usuario-banco.js",
+    "verificar-cripto": "node src/database/verificar-cripto.js",
+    "testar-email": "node src/database/testar-email.js",
+    "testar-avisos": "node src/database/testar-email-avisos.js",
+    "testar-mensagens": "node src/database/testar-mensagens.js",
+    "diagnostico": "node src/database/diagnostico.js",
+    "email-demo": "node src/database/email-demonstracao.js",
+    "banco": "npm run migrar && npm run seed",
+    "rotacionar-chave": "node src/database/rotacionar-chave.js",
+    "descobrir-chave": "node src/database/descobrir-chave.js",
+    "restaurar-modelos": "node src/database/restaurar-modelos.js",
+    "backup": "node src/database/backup.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.5",
+    "nodemailer": "^10.1.0"
+  }
+}

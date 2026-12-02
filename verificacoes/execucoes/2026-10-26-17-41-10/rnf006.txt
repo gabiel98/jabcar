@@ -1,0 +1,64 @@
+====================================================================
+RNF006 - varredura automatizada de segurança
+API: http://localhost:3333/api
+====================================================================
+
+[1] Dependências vulneráveis (npm audit)
+  ok   npm audit em raiz (produção) — críticas 0, altas 0, moderadas 0, baixas 0
+  ok   raiz: graves apenas em desenvolvimento — 2 não alcança(m) produção — relatado, não impeditivo
+         critical concurrently (dependência direta)
+                  causa: shell-quote
+                  correção: npm audit fix resolve
+         critical shell-quote
+                  causa: shell-quote: `quote()` command injection via a line terminator in a token after a `{ comment }` token
+                  correção: npm audit fix resolve
+  ok   npm audit em server (produção) — críticas 0, altas 0, moderadas 0, baixas 0
+  ok   npm audit em web (produção) — críticas 0, altas 0, moderadas 0, baixas 0
+
+[2] Cabeçalhos de proteção na resposta da API
+  ok   x-content-type-options — valor "nosniff"
+  ok   x-frame-options — valor "DENY"
+  ok   referrer-policy — valor "same-origin"
+  ok   x-powered-by ausente — não anuncia a pilha
+  ok   strict-transport-security coerente com o esquema — ausente sob HTTP, como previsto
+
+[3] Injeção de SQL nos parâmetros de consulta
+  ok   busca com condição sempre verdadeira — HTTP 200
+  ok   busca com encerrar o comando e emendar outro — HTTP 200
+  ok   busca com juntar dados de outra tabela — HTTP 200
+  ok   tabela de solicitações intacta após as tentativas — HTTP 200
+
+[4] Acesso sem autenticação
+  ok   /dashboard sem token recusa — HTTP 401
+  ok   /usuarios sem token recusa — HTTP 401
+  ok   /solicitacoes sem token recusa — HTTP 401
+  ok   token forjado recusado — HTTP 401
+
+[5] Exposição de dado sensível nas respostas
+  ok   /usuarios não devolve hash de senha
+  ok   /usuarios não devolve token de recuperação de senha
+  ok   /usuarios não devolve dado cifrado entregue sem decifrar
+  ok   /dashboard não devolve hash de senha
+  ok   /dashboard não devolve token de recuperação de senha
+  ok   /dashboard não devolve dado cifrado entregue sem decifrar
+  ok   /auth/me não devolve hash de senha
+  ok   /auth/me não devolve token de recuperação de senha
+  ok   /auth/me não devolve dado cifrado entregue sem decifrar
+
+[5] Acesso a recurso de outro usuário
+  ok   acesso a solicitação de outro usuário — recusado com HTTP 403, como previsto
+  ok   edição de solicitação de outro usuário — recusado com HTTP 403
+
+[6] Atribuição em massa de campos sensíveis
+  ok   promoção de perfil pela própria edição de perfil — o campo perfil foi descartado; continua SOLICITANTE
+  ok   promoção pela rota de usuários — recusado com HTTP 403
+
+[7] Limite de tentativas de autenticação
+  ok   limite de tentativas de login — a conta foi bloqueada após 5 tentativa(s) inválida(s), com HTTP 423
+  ok   bloqueio desfeito ao fim da verificação — contador zerado e bloqueio removido no banco, para a verificação ser reexecutável
+  ok   conta utilizável após o desbloqueio — login válido aceito normalmente
+
+====================================================================
+33 de 33 verificações aprovadas
+
+Relatório em verificacoes/bloco4/evidencias/rnf006-resultado.json

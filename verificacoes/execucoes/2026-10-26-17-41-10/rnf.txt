@@ -1,0 +1,170 @@
+
+ ======================================================================
+  JabCar — verificação automatizada dos requisitos não funcionais
+  ====================================================================
+
+  As verificações marcadas abaixo precisam da API no ar:
+    - RNF007 — Autenticação e autorização
+    - RNF011 — Capacidade de importação
+
+  RNF007 — Autenticação e autorização
+  --------------------------------------------------------------------
+
+  1. Exigência de autenticação
+    [ok]    5 rota(s) recusaram acesso sem token (401)
+
+  2. Matriz de autorização — 39 rotas × 5 perfis
+    + + · · ·  GET    /permissoes                            permissões por perfil
+    + + · · ·  PUT    /permissoes                            alterar permissões
+    + + · · ·  GET    /auditoria                             trilha de auditoria
+    + + · · ·  GET    /auditoria/opcoes                      filtros da auditoria
+    + + · · ·  PUT    /regras                                alterar regra de negócio
+    + + · · ·  DELETE /regras/99999                          excluir regra
+    + + · · ·  POST   /sistema/rotinas                       executar rotinas do sistema
+    + + · · ·  GET    /canais                                estado dos canais de notificação
+    + + · · ·  GET    /canais/historico                      log de envio
+    + + · · ·  GET    /canais/templates                      modelos de mensagem
+    + + · · ·  PUT    /canais/templates/alerta_gestao        editar modelo
+    + + · · ·  GET    /notificacoes/externas                 log de envio externo
+    + + · · ·  GET    /relatorios/supervisao                 painel de supervisão
+    + + · · ·  GET    /viagens/deslocamentos/pendentes       deslocamentos a aprovar
+    + + · · ·  POST   /viagens/1/deslocamento                decidir deslocamento
+    + + · · ·  POST   /reverter/solicitacao/1                reverter decisão
+    + + + · ·  GET    /usuarios                              listar usuários
+    + + + · ·  POST   /usuarios                              cadastrar usuário
+    + + + · ·  PUT    /usuarios/99999                        editar usuário
+    + + + · ·  GET    /convites                              listar convites
+    + + + · ·  POST   /convites                              gerar convite
+    + + + · ·  POST   /viagens                               criar viagem
+    + + + · ·  PUT    /viagens/99999                         editar viagem
+    + + + · ·  POST   /viagens/99999/cancelar                cancelar viagem
+    + + + · ·  POST   /solicitacoes/99999/decidir            aprovar ou recusar solicitação
+    + + + · ·  GET    /ocorrencias                           ocorrências da frota
+    + + + · ·  GET    /relatorios/frota                      relatório da frota
+    + + + · ·  GET    /relatorios/consumo                    relatório de consumo
+    + + + · ·  POST   /veiculos                              cadastrar veículo
+    + + + · ·  POST   /manutencoes                           registrar manutenção
+    + + + · ·  POST   /abastecimentos                        registrar abastecimento
+    + + + · ·  POST   /taxas                                 cadastrar taxa
+    + + + · ·  POST   /multas                                cadastrar multa
+    + + + · ·  POST   /importar/manutencoes                  importar planilha
+    + + + + +  GET    /dashboard                             painel inicial
+    + + + + +  GET    /solicitacoes                          solicitações visíveis ao perfil
+    + + + + +  GET    /viagens                               agenda visível ao perfil
+    + + + + +  GET    /notificacoes                          notificações próprias
+    + + + + +  GET    /minhas-permissoes                     permissões do próprio perfil
+
+    legenda: + acesso permitido conferido · acesso negado conferido X divergência
+    ordem dos perfis: DESENVOLVEDOR, ADMIN, COORDENACAO, SOLICITANTE, MOTORISTA
+
+  Política de senha (RNF007)
+  --------------------------------------------------------------------
+    [ok]    recusou senha curta
+    [ok]    recusou senha só minúsculas
+    [ok]    recusou senha só letras e números
+    [ok]    recusou senha sequência óbvia
+    [ok]    recusou senha repetição
+    [ok]    recusou senha nome do sistema
+    [ok]    recusou senha senha institucional padrão
+    [ok]    aceitou senha forte
+            senha de demonstração restaurada no banco
+
+    7 de 7 senhas fracas recusadas.
+
+  --------------------------------------------------------------------
+  195 combinações verificadas: 111 acessos permitidos e 84 negados conferidos.
+  7 de 7 senhas fracas recusadas pela política.
+  Nenhuma divergência: 100% das rotas sensíveis respeitam o controle por papéis.
+
+
+  RNF008 — Criptografia
+  ------------------------------------------------------------
+
+  1. Armazenamento de senhas
+    [ok]    9 senha(s) com bcrypt, nenhuma em texto claro
+            exemplo do formato: $2a$10$... (60 caracteres)
+    [ok]    fator de custo 10 (mínimo recomendado: 10)
+    [ok]    nenhum token de recuperação vencido guardado
+
+  2. Segredos fora do código-fonte
+    [FALHA] 1 possível(is) segredo(s) escrito(s) no código
+            server\src\database\testar-email-avisos.js:21 — senha ou chave literal
+    [ok]    .env está no .gitignore
+
+  3. Chaves configuradas
+    [ok]    JWT_SECRET definida, própria e com 22 caracteres
+    [ok]    CRYPTO_KEY definida, própria e com 17 caracteres
+    [ok]    cada segredo tem valor próprio
+            HTTPS não configurado — esperado em desenvolvimento; exigido em publicação
+
+  ------------------------------------------------------------
+  Resultado: 1 problema(s) encontrado(s).
+
+
+  RNF009 — Código limpo e bem documentado
+  ------------------------------------------------------------
+
+  1. Separação em camadas (MVC)
+    [ok]    34 arquivo(s) de controller, rota, middleware, serviço e utilitário sem SQL
+            toda consulta está concentrada em server/src/models e server/src/config/banco.js
+    [ok]    nenhum model manipula requisição ou resposta HTTP
+
+  2. Documentação dos módulos
+    [ok]    95 de 95 módulos documentados (100%, meta 80%)
+            componentes de components/ui ficam fora da contagem: são gerados pela biblioteca shadcn/ui
+
+  3. Tamanho dos módulos (observação)
+            95 módulos, 23279 linhas, média de 245 por arquivo
+            cinco maiores:
+               3208  server/src/database/acentuar.js
+               1016  web/src/pages/Viagens.jsx
+                908  web/src/pages/Administracao.jsx
+                771  server/src/controllers/ViagemController.js
+                751  web/src/pages/Solicitacoes.jsx
+
+  ------------------------------------------------------------
+  Resultado: todos os pontos verificados estão conformes.
+  A análise estática é verificada à parte, pelo ESLint.
+
+
+  RNF011 — Capacidade de importação de dados
+  ----------------------------------------------------------------
+
+  1. Tamanho da carga
+            10000 registros ocupam 0.79 MB no formato enviado pela tela
+            o servidor aceita corpo de até 12 MB, acima do limite de 10 MB declarado
+
+  2. Importação no limite declarado
+    [ok]    10000 registros importados em 32.5 s
+            média de 3.25 ms por registro
+
+  3. Recusa acima do limite
+    [ok]    10001 registros recusados: "Limite de 10.000 registros por importação"
+
+  4. Validação e relatório de erros
+    [ok]    2 linha(s) válida(s) importada(s) e 3 recusada(s)
+            as linhas boas entram mesmo com erros no mesmo arquivo
+            linha 3: placa "XXX0000" não encontrada
+            linha 4: data obrigatória
+            linha 5: litros e preco_litro são obrigatórios
+
+  5. Tipo de importação inválido
+    [ok]    recusado: "Tipo de importação inválido"
+
+  6. Limpeza dos registros de teste
+            10002 registro(s) de teste removido(s) da base
+
+  ----------------------------------------------------------------
+  Resultado: a capacidade declarada se confirma na execução.
+
+
+  ====================================================================
+  Resumo
+  ====================================================================
+    [conforme]    RNF007 — Autenticação e autorização
+    [pendências]  RNF008 — Criptografia
+    [conforme]    RNF009 — Código limpo e documentado
+    [conforme]    RNF011 — Capacidade de importação
+
+  1 de 4 verificação(ões) com pendências.
+

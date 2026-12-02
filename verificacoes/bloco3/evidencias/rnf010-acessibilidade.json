@@ -1,0 +1,285 @@
+[
+  {
+    "tela": "Login",
+    "url": "/login",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 3,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": ".text-warning | .ml-1 | .border-warning\\/40 > .truncate.text-muted-foreground"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 3,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": ".text-warning | .ml-1 | .border-warning\\/40 > .truncate.text-muted-foreground"
+      }
+    ]
+  },
+  {
+    "tela": "Painel",
+    "url": "/",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 17,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "li:nth-child(1) > .bg-warning\\/15.dark\\:text-warning.text-warning | li:nth-child(3) > .bg-warning\\/15.dark\\:text-warning.text-warning | li:nth-child(5) > .bg-warning\\/15.dark\\:text-warning.text-warning"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 17,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "li:nth-child(1) > .bg-warning\\/15.dark\\:text-warning.text-warning | li:nth-child(3) > .bg-warning\\/15.dark\\:text-warning.text-warning | li:nth-child(5) > .bg-warning\\/15.dark\\:text-warning.text-warning"
+      }
+    ]
+  },
+  {
+    "tela": "Solicitações",
+    "url": "/solicitacoes",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 11,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": ".border-l-success.border-l-4.transition-shadow:nth-child(1) > .space-y-3.p-5 > .justify-between.items-start.gap-3 > .bg-success\\/15.dark\\:text-success.px-2 | .border-l-warning.border-l-4.transition-shadow:nth-child(2) > .space-y-3.p-5 > .justify-between.items-start.gap-3 > .bg-warning\\/15.dark\\:text-warning.text-warning | .border-l-success.border-l-4.transition-shadow:nth-child(3) > .space-y-3.p-5 > .justify-between.items-start.gap-3 > .bg-success\\/15.dark\\:text-success.px-2"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 11,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": ".border-l-success.border-l-4.transition-shadow:nth-child(1) > .space-y-3.p-5 > .justify-between.items-start.gap-3 > .bg-success\\/15.dark\\:text-success.px-2 | .border-l-warning.border-l-4.transition-shadow:nth-child(2) > .space-y-3.p-5 > .justify-between.items-start.gap-3 > .bg-warning\\/15.dark\\:text-warning.text-warning | .border-l-success.border-l-4.transition-shadow:nth-child(3) > .space-y-3.p-5 > .justify-between.items-start.gap-3 > .bg-success\\/15.dark\\:text-success.px-2"
+      }
+    ]
+  },
+  {
+    "tela": "Viagens",
+    "url": "/viagens",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 12,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": ".bg-muted\\/30.border-r.border-b:nth-child(1) > .text-muted-foreground\\/60.h-6.w-6 | .bg-muted\\/30.border-r.border-b:nth-child(2) > .text-muted-foreground\\/60.h-6.w-6 | .bg-muted\\/30.border-r.border-b:nth-child(3) > .text-muted-foreground\\/60.h-6.w-6"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 12,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": ".bg-muted\\/30.border-r.border-b:nth-child(1) > .text-muted-foreground\\/60.h-6.w-6 | .bg-muted\\/30.border-r.border-b:nth-child(2) > .text-muted-foreground\\/60.h-6.w-6 | .bg-muted\\/30.border-r.border-b:nth-child(3) > .text-muted-foreground\\/60.h-6.w-6"
+      }
+    ]
+  },
+  {
+    "tela": "Frota",
+    "url": "/frota",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 16,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-garagens | tr:nth-child(1) > td:nth-child(6) > .bg-success\\/15.text-success.dark\\:text-success | tr:nth-child(1) > td:nth-child(7) > .bg-success\\/15.text-success.dark\\:text-success"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 16,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-garagens | tr:nth-child(1) > td:nth-child(6) > .bg-success\\/15.text-success.dark\\:text-success | tr:nth-child(1) > td:nth-child(7) > .bg-success\\/15.text-success.dark\\:text-success"
+      }
+    ]
+  },
+  {
+    "tela": "Manutenção",
+    "url": "/manutencao",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 16,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-itens | #radix-\\:r5\\:-trigger-importar | tr:nth-child(1) > td:nth-child(3) > .bg-warning\\/15.dark\\:text-warning.text-warning"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 16,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-itens | #radix-\\:r5\\:-trigger-importar | tr:nth-child(1) > td:nth-child(3) > .bg-warning\\/15.dark\\:text-warning.text-warning"
+      }
+    ]
+  },
+  {
+    "tela": "Abastecimento",
+    "url": "/abastecimento",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 2,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-postos | #radix-\\:r5\\:-trigger-importar"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 2,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-postos | #radix-\\:r5\\:-trigger-importar"
+      }
+    ]
+  },
+  {
+    "tela": "Licenciamento",
+    "url": "/licenciamento",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 6,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-multas | .bg-success\\/15 | tr:nth-child(3) > td:nth-child(5) > .bg-warning\\/15.dark\\:text-warning.text-warning"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 6,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-multas | .bg-success\\/15 | tr:nth-child(3) > td:nth-child(5) > .bg-warning\\/15.dark\\:text-warning.text-warning"
+      }
+    ]
+  },
+  {
+    "tela": "Usuários",
+    "url": "/usuarios",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 18,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "tr:nth-child(1) > td:nth-child(3) > .bg-muted.px-2.py-0\\.5 | tr:nth-child(1) > td:nth-child(5) > .bg-success\\/15.text-success.dark\\:text-success | tr:nth-child(2) > td:nth-child(3) > .bg-muted.px-2.py-0\\.5"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 18,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "tr:nth-child(1) > td:nth-child(3) > .bg-muted.px-2.py-0\\.5 | tr:nth-child(1) > td:nth-child(5) > .bg-success\\/15.text-success.dark\\:text-success | tr:nth-child(2) > td:nth-child(3) > .bg-muted.px-2.py-0\\.5"
+      }
+    ]
+  },
+  {
+    "tela": "Relatórios",
+    "url": "/relatorios",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 10,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-pendencias | #radix-\\:r5\\:-trigger-frota | #radix-\\:r5\\:-trigger-manutencao"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 10,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-pendencias | #radix-\\:r5\\:-trigger-frota | #radix-\\:r5\\:-trigger-manutencao"
+      }
+    ]
+  },
+  {
+    "tela": "Administração",
+    "url": "/administracao",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 5,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-auditoria | #radix-\\:r5\\:-trigger-permissoes | #radix-\\:r5\\:-trigger-regras"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 5,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": "#radix-\\:r5\\:-trigger-auditoria | #radix-\\:r5\\:-trigger-permissoes | #radix-\\:r5\\:-trigger-regras"
+      }
+    ]
+  },
+  {
+    "tela": "Perfil",
+    "url": "/perfil",
+    "nivelA": [],
+    "nivelAA": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 12,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": ".bg-muted | .gap-1.sm\\:flex-row.sm\\:gap-3:nth-child(1) > .flex-1.min-w-0 > .font-semibold > .bg-warning\\/15.dark\\:text-warning.ml-2 | .gap-1.sm\\:flex-row.sm\\:gap-3:nth-child(2) > .flex-1.min-w-0 > .font-semibold > .bg-warning\\/15.dark\\:text-warning.ml-2"
+      }
+    ],
+    "contraste": [
+      {
+        "regra": "color-contrast",
+        "impacto": "serious",
+        "ocorrencias": 12,
+        "descricao": "Elements must meet minimum color contrast ratio thresholds",
+        "onde": ".bg-muted | .gap-1.sm\\:flex-row.sm\\:gap-3:nth-child(1) > .flex-1.min-w-0 > .font-semibold > .bg-warning\\/15.dark\\:text-warning.ml-2 | .gap-1.sm\\:flex-row.sm\\:gap-3:nth-child(2) > .flex-1.min-w-0 > .font-semibold > .bg-warning\\/15.dark\\:text-warning.ml-2"
+      }
+    ]
+  },
+  {
+    "tela": "Confirmação de presença",
+    "url": "/confirmar/{token}",
+    "nivelA": [],
+    "nivelAA": [],
+    "contraste": []
+  }
+]

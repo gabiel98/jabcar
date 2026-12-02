@@ -1,0 +1,267 @@
+{
+  "data": "2026-10-26T17:46:18.160Z",
+  "api": "http://localhost:3333/api",
+  "resultados": [
+    {
+      "categoria": "dependências",
+      "item": "npm audit em raiz (produção)",
+      "ok": true,
+      "detalhe": "críticas 0, altas 0, moderadas 0, baixas 0"
+    },
+    {
+      "categoria": "dependências",
+      "item": "raiz: graves apenas em desenvolvimento",
+      "ok": true,
+      "detalhe": "2 não alcança(m) produção — relatado, não impeditivo"
+    },
+    {
+      "categoria": "dependências",
+      "item": "npm audit em server (produção)",
+      "ok": true,
+      "detalhe": "críticas 0, altas 0, moderadas 0, baixas 0"
+    },
+    {
+      "categoria": "dependências",
+      "item": "npm audit em web (produção)",
+      "ok": true,
+      "detalhe": "críticas 0, altas 0, moderadas 0, baixas 0"
+    },
+    {
+      "categoria": "cabeçalhos",
+      "item": "x-content-type-options",
+      "ok": true,
+      "detalhe": "valor \"nosniff\""
+    },
+    {
+      "categoria": "cabeçalhos",
+      "item": "x-frame-options",
+      "ok": true,
+      "detalhe": "valor \"DENY\""
+    },
+    {
+      "categoria": "cabeçalhos",
+      "item": "referrer-policy",
+      "ok": true,
+      "detalhe": "valor \"same-origin\""
+    },
+    {
+      "categoria": "cabeçalhos",
+      "item": "x-powered-by ausente",
+      "ok": true,
+      "detalhe": "não anuncia a pilha"
+    },
+    {
+      "categoria": "cabeçalhos",
+      "item": "strict-transport-security coerente com o esquema",
+      "ok": true,
+      "detalhe": "ausente sob HTTP, como previsto"
+    },
+    {
+      "categoria": "injeção",
+      "item": "busca com condição sempre verdadeira",
+      "ok": true,
+      "detalhe": "HTTP 200"
+    },
+    {
+      "categoria": "injeção",
+      "item": "busca com encerrar o comando e emendar outro",
+      "ok": true,
+      "detalhe": "HTTP 200"
+    },
+    {
+      "categoria": "injeção",
+      "item": "busca com juntar dados de outra tabela",
+      "ok": true,
+      "detalhe": "HTTP 200"
+    },
+    {
+      "categoria": "injeção",
+      "item": "tabela de solicitações intacta após as tentativas",
+      "ok": true,
+      "detalhe": "HTTP 200"
+    },
+    {
+      "categoria": "autenticação",
+      "item": "/dashboard sem token recusa",
+      "ok": true,
+      "detalhe": "HTTP 401"
+    },
+    {
+      "categoria": "autenticação",
+      "item": "/usuarios sem token recusa",
+      "ok": true,
+      "detalhe": "HTTP 401"
+    },
+    {
+      "categoria": "autenticação",
+      "item": "/solicitacoes sem token recusa",
+      "ok": true,
+      "detalhe": "HTTP 401"
+    },
+    {
+      "categoria": "autenticação",
+      "item": "token forjado recusado",
+      "ok": true,
+      "detalhe": "HTTP 401"
+    },
+    {
+      "categoria": "exposição",
+      "item": "/usuarios não devolve hash de senha",
+      "ok": true,
+      "detalhe": ""
+    },
+    {
+      "categoria": "exposição",
+      "item": "/usuarios não devolve token de recuperação de senha",
+      "ok": true,
+      "detalhe": ""
+    },
+    {
+      "categoria": "exposição",
+      "item": "/usuarios não devolve dado cifrado entregue sem decifrar",
+      "ok": true,
+      "detalhe": ""
+    },
+    {
+      "categoria": "exposição",
+      "item": "/dashboard não devolve hash de senha",
+      "ok": true,
+      "detalhe": ""
+    },
+    {
+      "categoria": "exposição",
+      "item": "/dashboard não devolve token de recuperação de senha",
+      "ok": true,
+      "detalhe": ""
+    },
+    {
+      "categoria": "exposição",
+      "item": "/dashboard não devolve dado cifrado entregue sem decifrar",
+      "ok": true,
+      "detalhe": ""
+    },
+    {
+      "categoria": "exposição",
+      "item": "/auth/me não devolve hash de senha",
+      "ok": true,
+      "detalhe": ""
+    },
+    {
+      "categoria": "exposição",
+      "item": "/auth/me não devolve token de recuperação de senha",
+      "ok": true,
+      "detalhe": ""
+    },
+    {
+      "categoria": "exposição",
+      "item": "/auth/me não devolve dado cifrado entregue sem decifrar",
+      "ok": true,
+      "detalhe": ""
+    },
+    {
+      "categoria": "autorização",
+      "item": "acesso a solicitação de outro usuário",
+      "ok": true,
+      "detalhe": "recusado com HTTP 403, como previsto"
+    },
+    {
+      "categoria": "autorização",
+      "item": "edição de solicitação de outro usuário",
+      "ok": true,
+      "detalhe": "recusado com HTTP 403"
+    },
+    {
+      "categoria": "autorização",
+      "item": "promoção de perfil pela própria edição de perfil",
+      "ok": true,
+      "detalhe": "o campo perfil foi descartado; continua SOLICITANTE"
+    },
+    {
+      "categoria": "autorização",
+      "item": "promoção pela rota de usuários",
+      "ok": true,
+      "detalhe": "recusado com HTTP 403"
+    },
+    {
+      "categoria": "autenticação",
+      "item": "limite de tentativas de login",
+      "ok": true,
+      "detalhe": "a conta foi bloqueada após 5 tentativa(s) inválida(s), com HTTP 423"
+    },
+    {
+      "categoria": "autenticação",
+      "item": "bloqueio desfeito ao fim da verificação",
+      "ok": true,
+      "detalhe": "contador zerado e bloqueio removido no banco, para a verificação ser reexecutável"
+    },
+    {
+      "categoria": "autenticação",
+      "item": "conta utilizável após o desbloqueio",
+      "ok": true,
+      "detalhe": "login válido aceito normalmente"
+    }
+  ],
+  "dependencias": [
+    {
+      "pasta": "raiz",
+      "resumoTudo": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 2,
+        "total": 2
+      },
+      "resumoProducao": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "pacotes": [
+        {
+          "nome": "concurrently",
+          "severidade": "critical",
+          "direta": true,
+          "causa": "shell-quote",
+          "correcao": "npm audit fix resolve"
+        },
+        {
+          "nome": "shell-quote",
+          "severidade": "critical",
+          "direta": false,
+          "causa": "shell-quote: `quote()` command injection via a line terminator in a token after a `{ comment }` token",
+          "correcao": "npm audit fix resolve"
+        }
+      ]
+    },
+    {
+      "pasta": "server",
+      "resumoTudo": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "resumoProducao": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "pacotes": []
+    },
+    {
+      "pasta": "web",
+      "resumoTudo": {},
+      "resumoProducao": {},
+      "pacotes": []
+    }
+  ]
+}

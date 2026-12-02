@@ -1,0 +1,86 @@
+# ============================================================
+#  Dependências e saídas de build
+# ============================================================
+node_modules/
+dist/
+build/
+*.log
+
+
+# ============================================================
+#  Segredos — nada aqui pode ir para o repositório
+# ============================================================
+# Contém a chave do JWT, a chave que cifra CNH e CPF em repouso, o token do
+# bot do Telegram e a senha de aplicativo do e-mail. Quem clonar o projeto
+# cria o seu a partir do .env.example, que é versionado e não tem segredo
+# nenhum.
+.env
+.env.local
+server/.env
+server/.env.local
+
+# Certificados de HTTPS, quando gerados localmente.
+certs/
+*.pem
+*.key
+*.crt
+*.pfx
+
+
+# ============================================================
+#  Dados — cópias do banco e estado da máquina
+# ============================================================
+# Um dump carrega os dados de todo mundo que usou o sistema: nomes,
+# telefones, documentos cifrados e os hashes das senhas. Mesmo numa base de
+# demonstração não há motivo para publicá-lo, e o arquivo ainda pesa alguns
+# megabytes a cada execução do backup.
+backups/
+*.sql.gz
+*.dump
+
+# Marca que o seed já rodou nesta máquina.
+.seed-executado
+
+# Redirecionamento das contas de teste para uma caixa de e-mail real,
+# gerado por "npm run email-demo". É estado da máquina, não do projeto.
+verificacoes/bloco3/contas.json
+
+
+# ============================================================
+#  Saídas geradas pelas ferramentas de teste
+# ============================================================
+# Reproduzíveis a partir dos scripts: quem clonar gera as próprias.
+verificacoes/bloco3/relatorio/
+test-results/
+playwright-report/
+blob-report/
+.last-run.json
+
+
+# ============================================================
+#  Material de trabalho que não é do sistema
+# ============================================================
+# Dossiês, roteiros e slides da defesa são notas de estudo do autor.
+docs/Dossie*
+docs/*Roteiro*
+docs/*Defesa*
+docs/DOSSIE*
+
+# Captura das telas usadas na monografia. Grava fora do repositório, depende
+# da base de demonstração carregada e não faz parte do sistema.
+scripts/
+
+
+# ============================================================
+#  Arquivos de editor e de sistema operacional
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.novo
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+desktop.ini

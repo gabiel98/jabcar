@@ -1,0 +1,7 @@
+
+> jabcar-server@1.0.0 limpar-testes
+> node src/database/limpar-testes.js
+
+Registros de teste removidos:
+  - 4 em solicitacoes (por destino)
+  - 20 em notificacoes (por mensagem)

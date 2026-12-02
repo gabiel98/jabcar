@@ -1,0 +1,11 @@
+Error: <PASTA-DO-PROJETO> does not exist
+    at resolveConfigFile2 (<PASTA-DO-PROJETO>\node_modules\playwright\lib\common\index.js:1498:11)
+    at resolveConfigLocation (<PASTA-DO-PROJETO>\node_modules\playwright\lib\common\index.js:1479:30)
+    at Object.loadConfigFromFile (<PASTA-DO-PROJETO>\node_modules\playwright\lib\common\index.js:1508:27)
+    at runTests (<PASTA-DO-PROJETO>\node_modules\playwright\lib\cli\testActions.js:44:51)
+    at _Command.<anonymous> (<PASTA-DO-PROJETO>\node_modules\playwright\lib\program.js:55:45)
+    at _Command.listener [as _actionHandler] (<PASTA-DO-PROJETO>\node_modules\playwright-core\lib\utilsBundle.js:54088:17)
+    at <PASTA-DO-PROJETO>\node_modules\playwright-core\lib\utilsBundle.js:54946:20
+    at _Command._chainOrCall (<PASTA-DO-PROJETO>\node_modules\playwright-core\lib\utilsBundle.js:54854:12)
+    at _Command._parseCommand (<PASTA-DO-PROJETO>\node_modules\playwright-core\lib\utilsBundle.js:54944:27)
+    at <PASTA-DO-PROJETO>\node_modules\playwright-core\lib\utilsBundle.js:54755:27

@@ -1,0 +1,81 @@
+{
+  "name": "jabcar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "JabCar — sistema web de gerenciamento de frota para a Coordenação de Transporte da UFRR",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "_comentario_instalacao": "Preparação do ambiente — rodar uma vez, na ordem",
+    "install:all": "npm install --prefix server && npm install --prefix web",
+    "migrar": "npm run migrar --prefix server",
+    "seed": "npm run seed --prefix server",
+    "banco": "npm run banco --prefix server",
+
+    "_comentario_execucao": "Uso diário",
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm run dev --prefix server\" \"npm run dev --prefix web\"",
+    "build": "npm run build --prefix web",
+    "start": "npm start --prefix server",
+
+    "_comentario_verificacao": "Verificação dos requisitos — ver verificacoes/COMO-REPRODUZIR.md",
+    "verificar-tudo": "node verificacoes/verificar-tudo.js",
+    "consolidar": "node verificacoes/consolidar.js",
+    "lint": "eslint .",
+    "lint:corrigir": "eslint . --fix",
+
+    "rnf": "node verificacoes/executar-todas.js",
+    "rnf007": "node verificacoes/rnf007-autorizacao.js",
+    "rnf008": "node verificacoes/rnf008-criptografia.js",
+    "rnf009": "node verificacoes/rnf009-arquitetura.js",
+    "rnf011": "node verificacoes/rnf011-importacao.js",
+    "rf002": "node verificacoes/rf002-senha.js",
+    "rf031": "node verificacoes/rf031-concorrencia.js",
+
+    "bloco3": "playwright test --config verificacoes/bloco3/playwright.config.js",
+    "bloco3:rnf002": "playwright test --config verificacoes/bloco3/playwright.config.js rnf002",
+    "bloco3:rnf003": "playwright test --config verificacoes/bloco3/playwright.config.js rnf003",
+    "bloco3:rnf010": "playwright test --config verificacoes/bloco3/playwright.config.js rnf010",
+    "bloco3:rf030": "playwright test --config verificacoes/bloco3/playwright.config.js rf030",
+    "bloco3:rf031": "playwright test --config verificacoes/bloco3/playwright.config.js rf031",
+    "bloco3:relatorio": "playwright show-report verificacoes/bloco3/relatorio",
+
+    "rnf001": "k6 run verificacoes/bloco4/rnf001-tempo-resposta.js",
+    "rnf001:cache": "node verificacoes/bloco4/rnf001-cache.js",
+    "rnf012": "k6 run verificacoes/bloco4/rnf012-escalabilidade.js",
+    "rnf012:rapido": "k6 run -e TOTAL=100 verificacoes/bloco4/rnf012-escalabilidade.js",
+    "rnf006": "node verificacoes/bloco4/rnf006-seguranca.js",
+    "rnf005": "node verificacoes/bloco4/rnf005-backup.js",
+    "rnf004": "node verificacoes/bloco4/rnf004-disponibilidade.js",
+    "rnf004:ensaio": "node verificacoes/bloco4/rnf004-disponibilidade.js ensaio",
+    "rnf004:relatorio": "node verificacoes/bloco4/rnf004-disponibilidade.js relatorio",
+    "rnf004:manutencao": "node verificacoes/bloco4/rnf004-disponibilidade.js manutencao",
+
+    "_comentario_manutencao": "Operação e diagnóstico",
+    "backup": "npm run backup --prefix server",
+    "limpar-testes": "npm run limpar-testes --prefix server",
+    "diagnostico": "npm run diagnostico --prefix server",
+    "verificar-cripto": "npm run verificar-cripto --prefix server",
+    "rotacionar-chave": "npm run rotacionar-chave --prefix server",
+    "descobrir-chave": "npm run descobrir-chave --prefix server --",
+    "testar-email": "npm run testar-email --prefix server",
+    "testar-avisos": "npm run testar-avisos --prefix server",
+    "testar-mensagens": "npm run testar-mensagens --prefix server --",
+    "email-demo": "npm run email-demo --prefix server --",
+    "acentuar": "npm run acentuar --prefix server"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.1",
+    "@eslint/js": "^9.17.0",
+    "@playwright/test": "^1.49.1",
+    "concurrently": "^9.1.0",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.17.0",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "globals": "^15.14.0",
+    "mysql2": "^3.11.5"
+  }
+}

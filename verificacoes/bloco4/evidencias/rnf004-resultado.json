@@ -1,0 +1,17 @@
+{
+  "inicio": "2026-10-26T17:46:21.615Z",
+  "fim": "2026-10-27T16:00:25.139Z",
+  "sondas": 15967,
+  "intervalo_s": 5,
+  "url": "http://localhost:3333/api/health",
+  "observado_ms": 80043524,
+  "manutencao_ms": 0,
+  "base_ms": 80043524,
+  "indisponivel_ms": 0,
+  "percentual": 100,
+  "alvo": 99.9,
+  "atende": true,
+  "interrupcoes": [],
+  "janelas": [],
+  "lacunas": []
+}
